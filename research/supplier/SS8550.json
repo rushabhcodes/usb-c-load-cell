@@ -1,0 +1,115 @@
+{
+  "query": "SS8550",
+  "results": [
+    {
+      "source": "jlcpcb",
+      "lcsc": 8542,
+      "mfr": "SS8550 Y2(RANGE:200-350)",
+      "package": "SOT-23",
+      "is_basic": true,
+      "is_preferred": false,
+      "description": "-55℃~+150℃ 1 PNP 1.5A 100MHz 100nA 200 25V 300mW 500mV 5V PNP SOT-23 Bipolar (BJT) ROHS",
+      "stock": 1147487,
+      "price": 0.0157
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 7420371,
+      "mfr": "SS8550",
+      "package": "SOT-23",
+      "is_basic": false,
+      "is_preferred": true,
+      "description": "-55℃~+150℃ 1 PNP 1.5A 100MHz 100nA 120 25V 300mW 500mV 5V PNP SOT-23 Bipolar (BJT) ROHS",
+      "stock": 886740,
+      "price": 0.0129
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 364314,
+      "mfr": "SS8550",
+      "package": "SOT-23",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "-55℃~+150℃ 1 PNP 1.5A 100MHz 100nA 25V 300mW 400 500mV 5V PNP SOT-23 Bipolar (BJT) ROHS",
+      "stock": 431923,
+      "price": 0.0153
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 53064210,
+      "mfr": "SS8550 Y2-TD(0.52)",
+      "package": "SOT-23",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "-55℃~+150℃ 1.5A 100MHz 100nA 1W 25V 300mV 5V 85 PNP SOT-23 Bipolar (BJT) ROHS",
+      "stock": 211180,
+      "price": 0.0128
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 50176451,
+      "mfr": "SS8550",
+      "package": "SOT-23",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "1 NPN 1.5A 100nA 150MHz 25V 300mW 400@100mA,1V 5V 600mV@800mA,80mA NPN SOT-23 Bipolar (BJT) ROHS",
+      "stock": 176792,
+      "price": 0.012
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 181161,
+      "mfr": "SS8550",
+      "package": "SOT-23",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "1 PNP 1.5A 100MHz 100nA 25V 300mW 400 500mV 5V PNP SOT-23 Bipolar (BJT) ROHS",
+      "stock": 158352,
+      "price": 0.0166
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 916393,
+      "mfr": "SS8550",
+      "package": "SOT-23",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "1 PNP 1.5A 100MHz 100nA 25V 300mW 400 500mV 5V PNP SOT-23 Bipolar (BJT) ROHS",
+      "stock": 142641,
+      "price": 0.0126
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 2926168,
+      "mfr": "SS8550",
+      "package": "SOT-23",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "1 PNP 1.5A 100nA 120MHz 20V 300mW 400 5V 600mV PNP SOT-23 Bipolar (BJT) ROHS",
+      "stock": 99619,
+      "price": 0.0109
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 22395785,
+      "mfr": "SS8550S",
+      "package": "SOT-23",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "",
+      "stock": 97809,
+      "price": 0.0076
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 51953471,
+      "mfr": "SS8550",
+      "package": "SOT-23",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "-55℃~+150℃ 1 PNP 1.5A 100MHz 100nA 25V 300mW 400@100mA,1V 500mV@800mA,80mA 5V PNP SOT-23 Bipolar (BJT) ROHS",
+      "stock": 83324,
+      "price": 0.0106
+    }
+  ]
+}

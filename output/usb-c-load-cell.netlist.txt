@@ -1,0 +1,359 @@
+COMPONENTS:
+ - J1: J1, source_component
+ - U3: USBLC6-2SC6
+ - U1: CH552E
+ - U2: HX711
+ - Q1: SS8550 Y2(RANGE:200-350)
+ - J2: SM04B-SRSS-TB(LF)(SN)
+ - R1: 5.1kΩ res0603 resistor
+ - R2: 5.1kΩ res0603 resistor
+ - R3: 20kΩ res0603 resistor
+ - R4: 8.2kΩ res0603 resistor
+ - R5: 4.7kΩ res0603 resistor
+ - R6: 10kΩ res0603 resistor
+ - R7: 10kΩ res0603 resistor
+ - R8: 100Ω res0603 resistor
+ - R9: 100Ω res0603 resistor
+ - R10: 10kΩ res0603 resistor
+ - C1: 1uF cap0603_nonpolarized capacitor
+ - C2: 100nF cap0603_nonpolarized capacitor
+ - C3: 100nF cap0603_nonpolarized capacitor
+ - C4: 100nF cap0603_nonpolarized capacitor
+ - C5: 100nF cap0603_nonpolarized capacitor
+ - C6: 100nF cap0603_nonpolarized capacitor
+ - C7: 10uF cap0603_nonpolarized capacitor
+ - C8: 100nF cap0603_nonpolarized capacitor
+ - C9: 100nF cap0603_nonpolarized capacitor
+ - C10: 100nF cap0603_nonpolarized capacitor
+ - JP1: 0Ω resistor
+ - TP1: TP1, source_component
+ - TP2: TP2, source_component
+ - TP3: TP3, source_component
+ - TP4: TP4, source_component
+ - TP5: TP5, source_component
+ - TP6: TP6, source_component
+ - TP7: TP7, source_component
+
+NET: VBUS
+  - JP1 pin2
+  - TP1 pin1
+  - C6 pin1 (+)
+  - C5 pin1 (+)
+  - C4 pin1 (+)
+  - C2 pin1 (+)
+  - C1 pin1 (+)
+  - Q1 E
+  - U3 pin5
+  - U2 DVDD
+  - U2 VSUP
+  - U1 VCC (VDD)
+  - J1 VBUS2
+  - J1 VBUS1
+
+NET: GND
+  - TP2 pin1
+  - J2 MOUNT2
+  - J2 MOUNT1
+  - J2 E_MINUS
+  - R10 pin2
+  - R6 pin2
+  - R5 pin2
+  - R4 pin2
+  - C9 pin2 (-)
+  - C8 pin2 (-)
+  - C7 pin2 (-)
+  - C6 pin2 (-)
+  - C5 pin2 (-)
+  - C4 pin2 (-)
+  - C3 pin2 (-)
+  - C2 pin2 (-)
+  - C1 pin2 (-)
+  - U3 pin2
+  - U2 XI
+  - U2 INPB
+  - U2 INNB
+  - U2 AGND
+  - U1 GND
+  - R2 pin2
+  - R1 pin2
+  - J1 GND2
+  - J1 GND1
+  - J1 EH3
+  - J1 EH4
+  - J1 EH1
+  - J1 EH2
+
+NET: CC1
+  - R1 pin1
+  - J1 CC1
+
+NET: CC2
+  - R2 pin1
+  - J1 CC2
+
+NET: USB_DP
+  - R7 pin2
+  - U1 P3_6
+  - U3 pin6
+  - U3 pin1
+  - J1 DP2
+  - J1 DP1
+
+NET: USB_DM
+  - U1 P3_7
+  - U3 pin4
+  - U3 pin3
+  - J1 DN1
+  - J1 DN2
+
+NET: V33
+  - C3 pin1 (+)
+  - U1 V33
+
+NET: DOUT
+  - TP3 pin1
+  - U2 DOUT
+  - U1 P1_4
+
+NET: PD_SCK
+  - TP4 pin1
+  - R5 pin1
+  - U2 PD_SCK
+  - U1 P1_5 (MOSI)
+
+NET: RESET
+  - TP5 pin1
+  - R6 pin1
+  - U1 RST
+
+NET: REG_BASE
+  - Q1 B
+  - U2 BASE
+
+NET: AVDD
+  - TP6 pin1
+  - J2 E_PLUS
+  - C8 pin1 (+)
+  - C7 pin1 (+)
+  - R3 pin1
+  - Q1 C
+  - U2 AVDD
+
+NET: VFB
+  - R4 pin1
+  - R3 pin2
+  - U2 VFB
+
+NET: VBG
+  - C9 pin1 (+)
+  - U2 VBG
+
+NET: SIGNAL_P
+  - R8 pin1
+  - J2 S_PLUS
+
+NET: SIGNAL_N
+  - R9 pin1
+  - J2 S_MINUS
+
+NET: INA_P
+  - C10 pin1 (+)
+  - R8 pin2
+  - U2 INPA
+
+NET: INA_N
+  - C10 pin2 (-)
+  - R9 pin2
+  - U2 INNA
+
+NET: RATE
+  - JP1 pin1
+  - R10 pin1
+  - U2 RATE
+
+NET: BOOT
+  - R7 pin1
+  - TP7 pin1
+
+
+EMPTY NET PINS:
+  - J1 SBU2
+  - J1 SBU1
+  - U1 P1_6 (MISO)
+  - U1 P1_7
+  - U2 XO
+
+COMPONENT_PINS:
+J1 (TYPE-C-31-M-12)
+- pin1(EH2): NETS(GND)
+- pin2(EH1): NETS(GND)
+- pin3(EH4): NETS(GND)
+- pin4(EH3): NETS(GND)
+- pin5(SBU2, B8): NETS(J1_SBU2)
+- pin6(CC1, A5): NETS(CC1)
+- pin7(DN2, B7): NETS(USB_DM)
+- pin8(DP1, A6): NETS(USB_DP)
+- pin9(DN1, A7): NETS(USB_DM)
+- pin10(DP2, B6): NETS(USB_DP)
+- pin11(SBU1, A8): NETS(J1_SBU1)
+- pin12(CC2, B5): NETS(CC2)
+- pin13(GND1, A1B12): NETS(GND)
+- pin14(GND2, B1A12): NETS(GND)
+- pin15(VBUS1, B4A9): NETS(VBUS)
+- pin16(VBUS2, A4B9): NETS(VBUS)
+
+U3 (USBLC6-2SC6)
+- pin1: NETS(USB_DP)
+- pin2: NETS(GND)
+- pin3: NETS(USB_DM)
+- pin4: NETS(USB_DM)
+- pin5: NETS(VBUS)
+- pin6: NETS(USB_DP)
+
+U1 (CH552E)
+- pin1(P1_4, T2_, CAP1_, SCS, TIN2, UCC1, AIN1): NETS(DOUT)
+- pin2(P1_5, MOSI, PWM1, TIN3, UCC2, AIN2): NETS(PD_SCK)
+- pin3(P1_6, MISO, RXD1, TIN4): NETS(U1_MISO)
+- pin4(P1_7, SCK, TXD1, TIN5): NETS(U1_SCK)
+- pin5(RST, T2EX_, CAP2_): NETS(RESET)
+- pin6(P3_6, UDP): NETS(USB_DP)
+- pin7(P3_7, UDM): NETS(USB_DM)
+- pin8(GND, VSS): NETS(GND)
+- pin9(VCC, VDD): NETS(VBUS)
+- pin10(V33): NETS(V33)
+
+U2 (HX711)
+- pin1(VSUP): NETS(VBUS)
+- pin2(BASE): NETS(REG_BASE)
+- pin3(AVDD): NETS(AVDD)
+- pin4(VFB): NETS(VFB)
+- pin5(AGND): NETS(GND)
+- pin6(VBG): NETS(VBG)
+- pin7(INNA): NETS(INA_N)
+- pin8(INPA): NETS(INA_P)
+- pin9(INNB): NETS(GND)
+- pin10(INPB): NETS(GND)
+- pin11(PD_SCK): NETS(PD_SCK)
+- pin12(DOUT): NETS(DOUT)
+- pin13(XO): NETS(U2_XO)
+- pin14(XI): NETS(GND)
+- pin15(RATE): NETS(RATE)
+- pin16(DVDD): NETS(VBUS)
+
+Q1 (SS8550 Y2(RANGE:200-350))
+- pin1(B): NETS(REG_BASE)
+- pin2(E): NETS(VBUS)
+- pin3(C): NETS(AVDD)
+
+J2 (SM04B-SRSS-TB(LF)(SN))
+- pin1(E_PLUS): NETS(AVDD)
+- pin2(E_MINUS): NETS(GND)
+- pin3(S_PLUS): NETS(SIGNAL_P)
+- pin4(S_MINUS): NETS(SIGNAL_N)
+- pin5(MOUNT1): NETS(GND)
+- pin6(MOUNT2): NETS(GND)
+
+R1 (5.1kΩ res0603)
+- pin1(anode, pos, left): NETS(CC1)
+- pin2(cathode, neg, right): NETS(GND)
+
+R2 (5.1kΩ res0603)
+- pin1(anode, pos, left): NETS(CC2)
+- pin2(cathode, neg, right): NETS(GND)
+
+R3 (20kΩ res0603)
+- pin1(anode, pos, left): NETS(AVDD)
+- pin2(cathode, neg, right): NETS(VFB)
+
+R4 (8.2kΩ res0603)
+- pin1(anode, pos, left): NETS(VFB)
+- pin2(cathode, neg, right): NETS(GND)
+
+R5 (4.7kΩ res0603)
+- pin1(anode, pos, left): NETS(PD_SCK)
+- pin2(cathode, neg, right): NETS(GND)
+
+R6 (10kΩ res0603)
+- pin1(anode, pos, left): NETS(RESET)
+- pin2(cathode, neg, right): NETS(GND)
+
+R7 (10kΩ res0603)
+- pin1(anode, pos, left): NETS(BOOT)
+- pin2(cathode, neg, right): NETS(USB_DP)
+
+R8 (100Ω res0603)
+- pin1(anode, pos, left): NETS(SIGNAL_P)
+- pin2(cathode, neg, right): NETS(INA_P)
+
+R9 (100Ω res0603)
+- pin1(anode, pos, left): NETS(SIGNAL_N)
+- pin2(cathode, neg, right): NETS(INA_N)
+
+R10 (10kΩ res0603)
+- pin1(anode, pos, left): NETS(RATE)
+- pin2(cathode, neg, right): NETS(GND)
+
+C1 (1uF cap0603_nonpolarized)
+- pin1(anode, pos, left): NETS(VBUS)
+- pin2(cathode, neg, right): NETS(GND)
+
+C2 (100nF cap0603_nonpolarized)
+- pin1(anode, pos, left): NETS(VBUS)
+- pin2(cathode, neg, right): NETS(GND)
+
+C3 (100nF cap0603_nonpolarized)
+- pin1(anode, pos, left): NETS(V33)
+- pin2(cathode, neg, right): NETS(GND)
+
+C4 (100nF cap0603_nonpolarized)
+- pin1(anode, pos, left): NETS(VBUS)
+- pin2(cathode, neg, right): NETS(GND)
+
+C5 (100nF cap0603_nonpolarized)
+- pin1(anode, pos, left): NETS(VBUS)
+- pin2(cathode, neg, right): NETS(GND)
+
+C6 (100nF cap0603_nonpolarized)
+- pin1(anode, pos, left): NETS(VBUS)
+- pin2(cathode, neg, right): NETS(GND)
+
+C7 (10uF cap0603_nonpolarized)
+- pin1(anode, pos, left): NETS(AVDD)
+- pin2(cathode, neg, right): NETS(GND)
+
+C8 (100nF cap0603_nonpolarized)
+- pin1(anode, pos, left): NETS(AVDD)
+- pin2(cathode, neg, right): NETS(GND)
+
+C9 (100nF cap0603_nonpolarized)
+- pin1(anode, pos, left): NETS(VBG)
+- pin2(cathode, neg, right): NETS(GND)
+
+C10 (100nF cap0603_nonpolarized)
+- pin1(anode, pos, left): NETS(INA_P)
+- pin2(cathode, neg, right): NETS(INA_N)
+
+JP1 (0Ω undefined)
+- pin1(anode, pos, left): NETS(RATE)
+- pin2(cathode, neg, right): NETS(VBUS)
+
+TP1
+- pin1: NETS(VBUS)
+
+TP2
+- pin1: NETS(GND)
+
+TP3
+- pin1: NETS(DOUT)
+
+TP4
+- pin1: NETS(PD_SCK)
+
+TP5
+- pin1: NETS(RESET)
+
+TP6
+- pin1: NETS(AVDD)
+
+TP7
+- pin1: NETS(BOOT)

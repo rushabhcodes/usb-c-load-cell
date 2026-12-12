@@ -1,0 +1,60 @@
+{
+  "query": "WJ124",
+  "results": [
+    {
+      "source": "jlcpcb",
+      "lcsc": 69811,
+      "mfr": "WJ124-3.81-02P-14-00A",
+      "package": "插件,P=3.81mm",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "-40℃~+105℃ 1 1.5 14~30 15A 1x2P 2 2P 3.81mm 300V Green Through Hole 插件,P=3.81mm Screw Terminal Blocks ROHS",
+      "stock": 19085,
+      "price": 0.1884
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 69809,
+      "mfr": "WJ124-3.81-04P-14-00A",
+      "package": "插件,P=3.81mm",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "-40℃~+105℃ 1 1.5 14~30 15A 1x4P 3.81mm 300V 4 4P Green Through Hole 插件,P=3.81mm Screw Terminal Blocks ROHS",
+      "stock": 11801,
+      "price": 0.3549
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 36780,
+      "mfr": "WJ124-3.81-03P-14-00A",
+      "package": "插件,P=3.81mm",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "-40℃~+105℃ 1 1.5 14~30 15A 1x3P 3 3.81mm 300V 3P Green Through Hole 插件,P=3.81mm Screw Terminal Blocks ROHS",
+      "stock": 7374,
+      "price": 0.2795
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 69810,
+      "mfr": "WJ124-3.81-06P-14-00A",
+      "package": "插件,P=3.81mm",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "-40℃~+105℃ 1 1.5 14~30 15A 1x6P 3.81mm 300V 6 6P Green Through Hole 插件,P=3.81mm Screw Terminal Blocks ROHS",
+      "stock": 2361,
+      "price": 0.5344
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 72336,
+      "mfr": "WJ124-3.81-05P-14-00A",
+      "package": "插件,P=3.81mm",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "-40℃~+105℃ 1 1.5 14~30 15A 1x5P 3.81mm 300V 5 5P Green Through Hole 插件,P=3.81mm Screw Terminal Blocks ROHS",
+      "stock": 905,
+      "price": 0.4737
+    }
+  ]
+}

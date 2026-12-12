@@ -1,0 +1,115 @@
+{
+  "query": "TYPE-C-31-M-12",
+  "results": [
+    {
+      "source": "jlcpcb",
+      "lcsc": 965793,
+      "mfr": "XL-1005UGC",
+      "package": "0402",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "-40℃~+85℃ 120° 249mcd 25mA 3V 516nm~531nm 531nm 80mW Discrete Diode Emerald Green Top-mount Water Clear 0402 LED Indication - Discrete ROHS",
+      "stock": 1487442,
+      "price": 0.0076
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 25503345,
+      "mfr": "XL-1005SURC",
+      "package": "0402",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "",
+      "stock": 1028024,
+      "price": 0.0084
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 2836319,
+      "mfr": "SRV05-4",
+      "package": "SOT-23-6",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "-40℃~+125℃ 0.6pF 12V 1uA 4.5A@8/20us 5V 60W@8/20us 9V ESD Four channels SOT-23-6 ESD and Surge Protection (TVS/ESD) ROHS",
+      "stock": 543592,
+      "price": 0.0259
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 965800,
+      "mfr": "XL-1608UOC-06",
+      "package": "0603",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "-40℃~+85℃ 120° 2.3V 20mA 315mcd 50mW 600nm~610nm 605nm Discrete Diode Orange Top-mount Water Clear 0603 LED Indication - Discrete ROHS",
+      "stock": 434994,
+      "price": 0.0072
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 29780122,
+      "mfr": "GT-TZ084B-H015-L1",
+      "package": "SMD-4P,5.2x5.2mm",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "",
+      "stock": 373869,
+      "price": 0.0104
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 41411783,
+      "mfr": "SMF14CA",
+      "package": "SOD-123FL",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "",
+      "stock": 345761,
+      "price": 0.0287
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 52878,
+      "mfr": "EST026",
+      "package": "插件",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "1 6.25mm Sheet-like Top 插件 SMD Quick Terminal ROHS",
+      "stock": 292561,
+      "price": 0.0318
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 2687118,
+      "mfr": "PESD5V0L1BA",
+      "package": "SOD-323",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "140pF 15V 1uA 30A@8/20us 550W@8/20us 5V Bidirectional ESD IEC 61000-4-2、IEC 61000-4-5、IEC 61000-4-4 SOD-323 ESD and Surge Protection (TVS/ESD) ROHS",
+      "stock": 234581,
+      "price": 0.0241
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 2926167,
+      "mfr": "SS8050",
+      "package": "SOT-23",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "-55℃~+150℃ 1 NPN 1.5A 100nA 120MHz 20V 300mW 400 5V 600mV NPN SOT-23 Bipolar (BJT) ROHS",
+      "stock": 229581,
+      "price": 0.0107
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 2926160,
+      "mfr": "S9012",
+      "package": "SOT-23",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "-55℃~+150℃ 1 PNP 100nA 25V 300MHz 300mW 400 500mA 5V 600mV PNP SOT-23 Bipolar (BJT) ROHS",
+      "stock": 212626,
+      "price": 0.007
+    }
+  ]
+}

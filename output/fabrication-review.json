@@ -1,0 +1,23 @@
+{
+  "status": "review only; DFM not approved",
+  "assembled_components": 26,
+  "bom_cpl_match": true,
+  "cpl_position_rotation_match": true,
+  "all_assembled_on_top": true,
+  "mounting_npths_verified": 4,
+  "archive_files": [
+    "F_Cu.gbr",
+    "F_SilkScreen.gbr",
+    "F_Mask.gbr",
+    "F_Paste.gbr",
+    "B_Cu.gbr",
+    "B_SilkScreen.gbr",
+    "B_Mask.gbr",
+    "B_Paste.gbr",
+    "Edge_Cuts.gbr",
+    "drill-L1-L2.drl",
+    "drill_npth.drl",
+    "bom.csv",
+    "pick_and_place.csv"
+  ]
+}

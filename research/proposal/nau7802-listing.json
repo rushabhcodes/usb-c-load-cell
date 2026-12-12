@@ -1,0 +1,25 @@
+{
+  "@context": "http://schema.org",
+  "@type": "Product",
+  "name": "Adafruit NAU7802 24-Bit ADC - STEMMA QT / Qwiic",
+  "description": "If you are feeling the stress and strain of modern life a Wheatstone bridge and you want to quantify it, this handy breakout will do the job, no sweat! The Adafruit NAU7802 contains a super-high-resolution 24-Bit differential ADC with extra gain and calibration circuitry that makes it perfect for measuring strain gauges / load cells or other sensors that have four wires that are connected in a Wheatstone bridge arrangement.",
+  "sku": 4538,
+  "image": [
+    "https://cdn-shop.adafruit.com//1024x768/4538-05.jpg",
+    "https://cdn-shop.adafruit.com//970x728/4538-06.jpg",
+    "https://cdn-shop.adafruit.com//970x728/4538-16.jpg",
+    "https://cdn-shop.adafruit.com//970x728/4538-15.jpg",
+    "https://cdn-shop.adafruit.com//970x728/4538-12.jpg",
+    "https://cdn-shop.adafruit.com//970x728/4538-14.jpg",
+    "https://cdn-shop.adafruit.com//970x728/4538-13.jpg"
+  ],
+  "offers": {
+    "@type": "Offer",
+    "availability": "http://schema.org/InStock",
+    "price": "5.9500",
+    "priceCurrency": "USD",
+    "itemCondition": "http://schema.org/NewCondition",
+    "url": "https://adafruit.com/product/4538",
+    "description": "If you are feeling the stress and strain of modern life a Wheatstone bridge and you want to quantify it, this handy breakout will do the job, no sweat! The Adafruit NAU7802 contains a super-high-resolution 24-Bit differential ADC with extra gain and calibration circuitry that makes it perfect for measuring strain gauges / load cells or other sensors that have four wires that are connected in a Wheatstone bridge arrangement.Each breakout comes with a NAU7802 ADC chip, plus some support circuitry, and 4 terminal blocks that can be used to connect a 4-wire sensor.The E- pad connects to ground (often a black wire), the E+ pad connects to a generated voltage from the NAU7802 that can be configured from 2.4V to 4.0V for a solid positive reference (often a red wire).Then A- and A+ pads connect to the differential outputs from the bridge. For example, connecting to a strain gauge these tend to be the white and green wires. There&#39;s also a secondary B+/B- port if you need to measure a second bridge.As the sensor is twisted and bent, the slight changes in resistance are converted to minuscule voltage changes that can be read by the NAU ADC for converting into force or mass measurements. You can use our Arduino library or CedarGrove&#39;s CircuitPython/Python library to configure and read the ADC for fast interfacing. Note that this sensor has a fixed I2C address, if multiple sensors are desired on one I2C bus, a multiplexer can be used.&nbsp;"
+  }
+}

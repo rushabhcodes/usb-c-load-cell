@@ -44,3 +44,14 @@ output/firmware/*.elf
 output/firmware/*.map
 output/firmware/*.lk
 output/firmware/*.mem
+
+# Temporary EDA exports / local review images
+output/baseline.kicad_pcb
+output/exact.kicad_pcb
+output/fabrication.kicad_pcb
+*.kicad_prl
+research/proposal/images/
+output/proposal/page-*-review.png
+output/proposal/proposal-page-1.png
+output/proposal/proposal-cost-page.png
+__snapshots__/*.diff.svg

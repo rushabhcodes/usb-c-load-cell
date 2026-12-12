@@ -5,5 +5,5 @@
   "source_no_power_pin_defined_warning": 3,
   "source_no_ground_pin_defined_warning": 2,
   "source_component_availability_warning": 23,
-  "supplier_footprint_mismatch_warning": 21
+  "supplier_footprint_mismatch_warning": 1
 }

@@ -1,23 +1,16 @@
 {
-  "status": "review only; DFM not approved",
+  "status": "PCB fabrication checks passed; unmanufactured prototype",
   "assembled_components": 26,
-  "bom_cpl_match": true,
-  "cpl_position_rotation_match": true,
-  "all_assembled_on_top": true,
+  "part_skus": 15,
+  "bom_cpl_source_match": true,
+  "coordinate_origin": "lower left of 24 x 30 mm envelope; X=source X+12, Y=source Y+15; mm; top-view CCW rotations",
+  "native_prepared_geometry_equal": true,
+  "physical_geometry_sha256": "4062cd7bb6328f38869010549f2e26cba1cd479076818272aefdd29529bdea59",
   "mounting_npths_verified": 4,
-  "archive_files": [
-    "F_Cu.gbr",
-    "F_SilkScreen.gbr",
-    "F_Mask.gbr",
-    "F_Paste.gbr",
-    "B_Cu.gbr",
-    "B_SilkScreen.gbr",
-    "B_Mask.gbr",
-    "B_Paste.gbr",
-    "Edge_Cuts.gbr",
-    "drill-L1-L2.drl",
-    "drill_npth.drl",
-    "bom.csv",
-    "pick_and_place.csv"
-  ]
+  "screw_keepout_radius_mm": 2.3,
+  "minimum_pad_bounding_box_margin_beyond_screw_keepout_mm": 0.576,
+  "kicad_version": "9.0.2",
+  "drc_violations": 0,
+  "unconnected_items": 0,
+  "not_tested": "Physical assembly, USB compliance, bridge noise/calibration, firmware upload and connector mating; no order or part reservation."
 }

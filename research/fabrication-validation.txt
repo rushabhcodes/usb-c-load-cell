@@ -1,0 +1,96 @@
+Building 1 file(s)...
+Building index.circuit.tsx...
+Generating circuit JSON...
+trace: `key` is not a prop. Trying to access it will result in `undefined` being returned. If you need to access the same value within the child component, you should pass it as a different prop. (https://react.dev/link/special-props)
+Saved autorouting paths to .tscircuit/autorouting-artifacts/index-circuit-tsx-2e2764dae4/subcircuit_source_group_0-phase-default-order-0.pcb-trace-paths.json (import this JSON into <autoroutingphase pcbTracePaths={...} />).
+Circuit JSON written to dist/index/circuit.json
+Schematic sheet "V1 USB-C bridge interface" uses a non-default size (360 × 270 mm). Prefer the default A4 sheet size (297 × 210 mm) for consistent schematic styling.
+The "Q" prefix is being used with a <chip />, try using it with a <transistor />
+The "J" prefix is being used with a <chip />, try using it with a <connector /> or <jumper />
+Component JP1 has ftype="simple_resistor" but reference designator should start with R
+Port SBU2 on J1 is missing a trace
+Port SBU1 on J1 is missing a trace
+U3 has no pin with requires_power=true
+U2 has no pin with requires_power=true
+Q1 has no pin with requires_power=true
+Q1 has no pin with requires_ground=true
+J2 has no pin with requires_ground=true
+R5 may not have availability from jlcpcb (C23162).
+R8 may not have availability from jlcpcb (C22775).
+R9 may not have availability from jlcpcb (C22775).
+R1 may not have availability from jlcpcb (C23186).
+R2 may not have availability from jlcpcb (C23186).
+R4 may not have availability from jlcpcb (C25981).
+R6 may not have availability from jlcpcb (C25804).
+R7 may not have availability from jlcpcb (C25804).
+R10 may not have availability from jlcpcb (C25804).
+R3 may not have availability from jlcpcb (C4184).
+chip "U3": the courtyard could not be checked because numbered pad positions do not match the USBLC6-2SC6 reference footprint. Check the selected package and pin layout.
+… 13 more source_component_availability_warning not shown
+Generating preview images...
+[index] Generating PCB PNG...
+[index] Written pcb.png
+[index] Generating schematic PNG...
+[index] Written schematic.png
+Generating GLB models for all builds...
+[index] Converting circuit to GLB...
+[index] Written 3d.glb
+
+Build complete
+  Circuits  1 passed
+  Options   pcb-png, schematic-png, glbs, autorouter-timeout
+  Output    dist
+
+✓ Done
+Build exiting with code 0: build finished successfully
+Exported to /workspace/usb-c-load-cell/output/fabrication.kicad_pcb!
+Prepared self-contained KiCad board; .20/.17 traces/clearance, .30 edge/hole clearance, .25 drill spacing; zones refilled.
+Found 0 violations
+Found 0 unconnected items
+Saved DRC Report to output/fab/drc.json
+Plotted to 'output/fab/gerbers/usb-c-load-cell-F_Cu.gtl'.
+Plotted to 'output/fab/gerbers/usb-c-load-cell-B_Cu.gbl'.
+Plotted to 'output/fab/gerbers/usb-c-load-cell-F_Paste.gtp'.
+Plotted to 'output/fab/gerbers/usb-c-load-cell-B_Paste.gbp'.
+Plotted to 'output/fab/gerbers/usb-c-load-cell-F_Silkscreen.gto'.
+Plotted to 'output/fab/gerbers/usb-c-load-cell-B_Silkscreen.gbo'.
+Plotted to 'output/fab/gerbers/usb-c-load-cell-F_Mask.gts'.
+Plotted to 'output/fab/gerbers/usb-c-load-cell-B_Mask.gbs'.
+Plotted to 'output/fab/gerbers/usb-c-load-cell-Edge_Cuts.gm1'.
+Created file 'output/fab/gerbers/usb-c-load-cell-PTH.drl'
+Created file 'output/fab/gerbers/usb-c-load-cell-NPTH.drl'
+Created file 'output/fab/gerbers/usb-c-load-cell-PTH-drl_map.pdf'.
+Created file 'output/fab/gerbers/usb-c-load-cell-NPTH-drl_map.pdf'.
+Done.
+Wrote position data to 'output/fab/kicad-positions.csv'.
+Plotted to 'output/fab/assembly.pdf'.
+Done.
+13:40:21: Debug: Adding duplicate image handler for 'PNG file'
+13:40:21: Debug: Adding duplicate image handler for 'JPEG file'
+13:40:21: Debug: Adding duplicate image handler for 'TIFF file'
+13:40:21: Debug: Adding duplicate image handler for 'GIF file'
+13:40:21: Debug: Adding duplicate image handler for 'PNM file'
+13:40:21: Debug: Adding duplicate image handler for 'PCX file'
+13:40:21: Debug: Adding duplicate image handler for 'IFF file'
+13:40:21: Debug: Adding duplicate image handler for 'Windows icon file'
+13:40:21: Debug: Adding duplicate image handler for 'Windows cursor file'
+13:40:21: Debug: Adding duplicate image handler for 'Windows animated cursor file'
+13:40:21: Debug: Adding duplicate image handler for 'TGA file'
+13:40:21: Debug: Adding duplicate image handler for 'XPM file'
+{
+  "status": "PCB fabrication checks passed; unmanufactured prototype",
+  "assembled_components": 26,
+  "part_skus": 15,
+  "bom_cpl_source_match": true,
+  "coordinate_origin": "lower left of 24 x 30 mm envelope; X=source X+12, Y=source Y+15; mm; top-view CCW rotations",
+  "native_prepared_geometry_equal": true,
+  "physical_geometry_sha256": "4062cd7bb6328f38869010549f2e26cba1cd479076818272aefdd29529bdea59",
+  "mounting_npths_verified": 4,
+  "screw_keepout_radius_mm": 2.3,
+  "minimum_pad_bounding_box_margin_beyond_screw_keepout_mm": 0.576,
+  "kicad_version": "9.0.2",
+  "drc_violations": 0,
+  "unconnected_items": 0,
+  "not_tested": "Physical assembly, USB compliance, bridge noise/calibration, firmware upload and connector mating; no order or part reservation."
+}
+Packaged output/usb-c-load-cell-gerbers.zip

@@ -1,0 +1,38 @@
+tsci prints a routing message before --json output when retained routes are loaded. Only that non-JSON line was separated; estimate values are unchanged.
+
+2 boards: Saved autorouting paths to .tscircuit/autorouting-artifacts/index-circuit-tsx-2e2764dae4/subcircuit_source_group_0-phase-default-order-0.pcb-trace-paths.json (import this JSON into <autoroutingphase pcbTracePaths={...} />).
+5 boards: Saved autorouting paths to .tscircuit/autorouting-artifacts/index-circuit-tsx-2e2764dae4/subcircuit_source_group_0-phase-default-order-0.pcb-trace-paths.json (import this JSON into <autoroutingphase pcbTracePaths={...} />).
+10 boards: Saved autorouting paths to .tscircuit/autorouting-artifacts/index-circuit-tsx-2e2764dae4/subcircuit_source_group_0-phase-default-order-0.pcb-trace-paths.json (import this JSON into <autoroutingphase pcbTracePaths={...} />).
+20 boards: Saved autorouting paths to .tscircuit/autorouting-artifacts/index-circuit-tsx-2e2764dae4/subcircuit_source_group_0-phase-default-order-0.pcb-trace-paths.json (import this JSON into <autoroutingphase pcbTracePaths={...} />).
+50 boards: Saved autorouting paths to .tscircuit/autorouting-artifacts/index-circuit-tsx-2e2764dae4/subcircuit_source_group_0-phase-default-order-0.pcb-trace-paths.json (import this JSON into <autoroutingphase pcbTracePaths={...} />).
+100 boards: Saved autorouting paths to .tscircuit/autorouting-artifacts/index-circuit-tsx-2e2764dae4/subcircuit_source_group_0-phase-default-order-0.pcb-trace-paths.json (import this JSON into <autoroutingphase pcbTracePaths={...} />).
+200 boards: Saved autorouting paths to .tscircuit/autorouting-artifacts/index-circuit-tsx-2e2764dae4/subcircuit_source_group_0-phase-default-order-0.pcb-trace-paths.json (import this JSON into <autoroutingphase pcbTracePaths={...} />).
+
+Using provided file: 'index.circuit.tsx'
+trace: `key` is not a prop. Trying to access it will result in `undefined` being returned. If you need to access the same value within the child component, you should pass it as a different prop. (https://react.dev/link/special-props)
+J1: cannot verify jlcpcb pick-and-place rotation (missing_supplier_pin1_location); PCB rotation 0 is unverified.
+U3: cannot verify jlcpcb pick-and-place rotation (missing_supplier_pin1_location); PCB rotation 90 is unverified.
+U1: cannot verify jlcpcb pick-and-place rotation (missing_supplier_pin1_location); PCB rotation 270 is unverified.
+U2: cannot verify jlcpcb pick-and-place rotation (missing_supplier_pin1_location); PCB rotation 0 is unverified.
+Q1: cannot verify jlcpcb pick-and-place rotation (missing_supplier_pin1_location); PCB rotation 90 is unverified.
+J2: cannot verify jlcpcb pick-and-place rotation (missing_supplier_pin1_location); PCB rotation 180 is unverified.
+R1: cannot verify jlcpcb pick-and-place rotation (missing_supplier_pin1_location); PCB rotation 90 is unverified.
+R2: cannot verify jlcpcb pick-and-place rotation (missing_supplier_pin1_location); PCB rotation 90 is unverified.
+R3: cannot verify jlcpcb pick-and-place rotation (missing_supplier_pin1_location); PCB rotation 0 is unverified.
+R4: cannot verify jlcpcb pick-and-place rotation (missing_supplier_pin1_location); PCB rotation 0 is unverified.
+R5: cannot verify jlcpcb pick-and-place rotation (missing_supplier_pin1_location); PCB rotation 180 is unverified.
+R6: cannot verify jlcpcb pick-and-place rotation (missing_supplier_pin1_location); PCB rotation 180 is unverified.
+R7: cannot verify jlcpcb pick-and-place rotation (missing_supplier_pin1_location); PCB rotation 0 is unverified.
+R8: cannot verify jlcpcb pick-and-place rotation (missing_supplier_pin1_location); PCB rotation 180 is unverified.
+R9: cannot verify jlcpcb pick-and-place rotation (missing_supplier_pin1_location); PCB rotation 180 is unverified.
+R10: cannot verify jlcpcb pick-and-place rotation (missing_supplier_pin1_location); PCB rotation 90 is unverified.
+C1: cannot verify jlcpcb pick-and-place rotation (missing_supplier_pin1_location); PCB rotation 90 is unverified.
+C2: cannot verify jlcpcb pick-and-place rotation (missing_supplier_pin1_location); PCB rotation 0 is unverified.
+C3: cannot verify jlcpcb pick-and-place rotation (missing_supplier_pin1_location); PCB rotation 0 is unverified.
+C4: cannot verify jlcpcb pick-and-place rotation (missing_supplier_pin1_location); PCB rotation 90 is unverified.
+C5: cannot verify jlcpcb pick-and-place rotation (missing_supplier_pin1_location); PCB rotation 90 is unverified.
+C6: cannot verify jlcpcb pick-and-place rotation (missing_supplier_pin1_location); PCB rotation 0 is unverified.
+C7: cannot verify jlcpcb pick-and-place rotation (missing_supplier_pin1_location); PCB rotation 90 is unverified.
+C8: cannot verify jlcpcb pick-and-place rotation (missing_supplier_pin1_location); PCB rotation 0 is unverified.
+C9: cannot verify jlcpcb pick-and-place rotation (missing_supplier_pin1_location); PCB rotation 0 is unverified.
+C10: cannot verify jlcpcb pick-and-place rotation (missing_supplier_pin1_location); PCB rotation 90 is unverified.

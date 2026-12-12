@@ -1,0 +1,22 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Product",
+  "name": "SparkFun Pro Micro - RP2040",
+  "description": "The SparkFun Pro Micro RP2040 is a low-cost, high performance board with flexible digital interfaces featuring the Raspberry Pi Foundation's RP2040",
+  "image": "https://www.sparkfun.com/media/catalog/product/1/8/18288-SparkFun_Pro_Micro_-_RP2040-01.jpg?optimize=low&bg-color=255,255,255&fit=bounds&height=&width=",
+  "offers": [
+    {
+      "@type": "Offer",
+      "priceCurrency": "USD",
+      "price": 11.25,
+      "seller": {
+        "@type": "Organization",
+        "name": "SparkFun Electronics"
+      },
+      "url": "https://www.sparkfun.com/sparkfun-pro-micro-rp2040.html"
+    }
+  ],
+  "url": "https://www.sparkfun.com/sparkfun-pro-micro-rp2040.html",
+  "sku": "DEV-18288",
+  "mpn": "DEV-18288"
+}

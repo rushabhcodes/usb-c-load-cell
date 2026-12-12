@@ -1,0 +1,22 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Product",
+  "name": "SparkFun Load Cell Amplifier - HX711",
+  "description": "The SparkFun Load Cell Amplifier provides an easy way to interface with load cells and add precise weight measurement to your microcontroller projects.",
+  "image": "https://www.sparkfun.com/media/catalog/product/1/3/13879-SparkFun_Load_Cell_Amplifier_-_HX711-01.jpg?optimize=low&bg-color=255,255,255&fit=bounds&height=&width=",
+  "offers": [
+    {
+      "@type": "Offer",
+      "priceCurrency": "USD",
+      "price": 4.95,
+      "seller": {
+        "@type": "Organization",
+        "name": "SparkFun Electronics"
+      },
+      "url": "https://www.sparkfun.com/sparkfun-load-cell-amplifier-hx711.html"
+    }
+  ],
+  "url": "https://www.sparkfun.com/sparkfun-load-cell-amplifier-hx711.html",
+  "sku": "SEN-13879",
+  "mpn": "SEN-13879"
+}

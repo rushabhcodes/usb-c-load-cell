@@ -31,12 +31,18 @@ mass, not a measured shipment. The baseline automatic estimate assumed 9.564 kg;
 `estimate-100-baseline.json` is retained only to show why that assumption changed.
 The 100-unit landed estimate range is $330.85–$414.48.
 
-The component pie lists every populated reference, grouped into 15 exact supplier
-types and 26 fitted parts. Each slice uses the applicable price tier for 100 boards;
-all colors share a blue hue. The exact component subtotal is $1.2986 per board
-($129.86 per 100). The estimator adds $1.14 in spares across the order, giving its
-$131.00 parts line. Spares are not falsely allocated to specific part types.
-JP1 is DNP; TP1–TP7 are bare test pads with no purchased parts.
+The cost page follows the reference's compact pie/legend and order-lines layout.
+Eight blue-shaded groups cover the full landed estimate: freight/taxes, fabrication
+and assembly, MCU, ADC, connectors, passives/transistor, USB ESD and estimated spares.
+The groups reconcile exactly to $371.37 per 100 boards. The order-lines table shows
+the underlying charges, order totals and per-board figures. Four decimal places
+on unit costs prevent rounding discrepancies; these remain planning estimates.
+
+Supporting JSON retains all 15 exact supplier types and 26 fitted references.
+The quantity-tier component subtotal is $1.2986 per board ($129.86 per 100).
+The estimator adds $1.14 in order-level spares, giving its $131.00 parts line;
+spares are not falsely allocated to specific part types. JP1 is DNP; TP1–TP7
+are bare test pads with no purchased parts.
 
 The landed assembled-board estimate is $3.71 per unit. The included sensor pigtail,
 packaging and programming/functional-testing costs remain unquoted/TBD. There is

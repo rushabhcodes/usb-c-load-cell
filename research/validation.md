@@ -25,7 +25,7 @@ Circuit JSON come from TSX and genuine native tsci routes.
 | `python3 scripts/supplier-stock.py` | Live LCSC exact-MPN listings: all 15 in stock; no JLC assembly allocation reserved |
 | Blender rendering of `dist/index/3d.glb` | 27 meshes: board plus 26 supplier package models; actual angled/top 1500 px PNGs visually inspected |
 | `python3 scripts/fill-proposal.py` | 9-page PDF filled and visually inspected; First 100 Sales & Decision page pixel-identical to original, every control blank/Off |
-| Component-cost readback | All 26 populated references in 15 supplier groups; $129.86 quantity-tier BOM + $1.14 estimator spares = $131.00 parts / 100 boards. One blue hue; unquoted accessories, packaging and programming/testing remain TBD. Pie/table exported as searchable vector PDF and PNG. |
+| Cost-page readback | Compact eight-group pie/legend plus order-lines table, matching the reference layout. Groups reconcile to $371.37 per 100 boards and cover all 26 populated references. Full 15-type supplier BOM retained in supporting JSON. One blue hue; unquoted additions remain TBD. Searchable vector PDF and PNG exported; all other proposal pages remain unchanged. |
 
 ## Fabrication conversion
 

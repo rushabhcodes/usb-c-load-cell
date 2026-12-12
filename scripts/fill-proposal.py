@@ -7,21 +7,13 @@ import matplotlib
 matplotlib.use('Agg')
 import matplotlib.pyplot as plt
 from matplotlib.patches import Rectangle
+plt.rcParams['text.parse_math']=False
 
 root=Path(__file__).resolve().parents[1]
 out=root/'output/proposal';out.mkdir(parents=True,exist_ok=True)
 source=root/'research/proposal/product-proposal-template.pdf'
 quote=json.loads((root/'research/proposal/estimate-100.json').read_text())
 board=round(quote['summary']['grandTotal']['total']/100,2)
-labels={
- 'C967938':'U1 · CH552E MCU', 'C43656':'U2 · HX711 ADC',
- 'C165948':'J1 · USB-C receptacle', 'C160404':'J2 · JST-SH connector',
- 'C7519':'U3 · USB ESD protection', 'C8542':'Q1 · SS8550 transistor',
- 'C23186':'R1, R2 · 5.1 kΩ', 'C4184':'R3 · 20 kΩ',
- 'C25981':'R4 · 8.2 kΩ', 'C23162':'R5 · 4.7 kΩ',
- 'C25804':'R6, R7, R10 · 10 kΩ', 'C22775':'R8, R9 · 100 Ω',
- 'C15849':'C1 · 1 µF', 'C14663':'C2–C6, C8–C10 · 100 nF', 'C19702':'C7 · 10 µF',
-}
 components=[]
 for line in quote['bom']:
  part=line['part'];needed=line['quantity']*100
@@ -35,51 +27,100 @@ assert len(components)==15 and sum(c['quantity_per_board'] for c in components)=
 parts_subtotal=round(sum(c['cost_per_board_usd'] for c in components),4)
 parts_order=next(r['total'] for r in quote['summary']['rows'] if r['key']=='parts')
 spares_order=round(parts_order-parts_subtotal*100,2)
+rows={r['key']:r['total'] for r in quote['summary']['rows']}
+by_code={c['lcsc']:c for c in components}
+main_codes={'C967938','C43656','C165948','C160404','C7519'}
+other=[c for c in components if c['lcsc'] not in main_codes]
+groups=[
+ {'label':'Shipping, duties\n& taxes','total':round(sum(rows[k] for k in ['shipping','import_taxes','disbursement_fee','sales_tax']),2),'references':[]},
+ {'label':'PCB fab + assembly','total':round(sum(rows[k] for k in ['fabrication','additional_fees','assembly']),2),'references':[]},
+ {'label':'MCU: CH552E (U1)','total':round(by_code['C967938']['cost_per_board_usd']*100,2),'references':['U1']},
+ {'label':'ADC: HX711 (U2)','total':round(by_code['C43656']['cost_per_board_usd']*100,2),'references':['U2']},
+ {'label':'Connectors: J1, J2\nUSB-C / JST-SH','total':round(sum(by_code[k]['cost_per_board_usd'] for k in ['C165948','C160404'])*100,2),'references':['J1','J2']},
+ {'label':'Passives + Q1\nR1–R10, C1–C10','total':round(sum(c['cost_per_board_usd'] for c in other)*100,2),'references':[r for c in other for r in c['references']]},
+ {'label':'USB ESD: USBLC6\n(U3)','total':round(by_code['C7519']['cost_per_board_usd']*100,2),'references':['U3']},
+ {'label':'Estimated spares','total':spares_order,'references':[]},
+]
+groups.sort(key=lambda g:g['total'],reverse=True)
+grand=quote['summary']['grandTotal']['total']
+assert round(sum(g['total'] for g in groups),2)==grand
+assert {r for g in groups for r in g['references']}=={r for c in components for r in c['references']}
+merchandise=round(sum(rows[k] for k in ['fabrication','additional_fees','assembly','parts']),2)
+order_lines=[
+ ('Parts (BOM, including estimated spares)',rows['parts'],False),
+ ('PCB fabrication',rows['fabrication'],False),
+ ('Small-board deburring fee',rows['additional_fees'],False),
+ ('SMT assembly (setup, stencil, loading, placement)',rows['assembly'],False),
+ ('Merchandise subtotal',merchandise,True),
+ ('Shipping (DHL Express, 1 kg assumed)',rows['shipping'],False),
+ ('Import duties (35% of merchandise)',rows['import_taxes'],False),
+ ('Duty / tax disbursement fee',rows['disbursement_fee'],False),
+ ('Sales tax (8.625% of merchandise)',rows['sales_tax'],False),
+ ('Grand total',grand,True),
+]
 record={'currency':'USD','quantity':100,'board_estimate':quote['summary']['grandTotal'],
  'component_lines':components,'component_subtotal_per_board_usd':parts_subtotal,
  'estimator_spares_per_100_boards_usd':spares_order,'estimated_parts_total_per_100_boards_usd':parts_order,
+ 'board_cost_groups':groups,'order_cost_lines':[{'label':name,'order_usd':value,'per_board_usd':round(value/100,4)} for name,value,_ in order_lines],
  'packaged_unit_cogs':None,'twice_cogs_target':None,'proposed_retail':19.99,'proposed_price_half':9.995,
  'unpriced_additions':['JST-SH pigtail','Packaging','Programming and functional testing'],
- 'basis':'Offline tsci Standard estimate; 1.0 kg shipment; default US DDP/tax assumptions, not a checkout quote. Component pie uses exact 100-board quantity tiers. Estimated spares are shown separately. Accessories, packaging and programming/test costs are TBD; no assumed labor charge or contingency is included in COGS.',
+ 'basis':'Offline tsci Standard estimate; 1.0 kg shipment; default US DDP/tax assumptions, not a checkout quote. Pie shows the full landed board estimate in eight groups. All 26 fitted components are covered; exact supplier prices remain in component_lines. Accessories, packaging and programming/testing are TBD; no assumed labor charge or contingency is added.',
  'first_100_sales_and_decision':'left blank at user request'}
 (out/'cost-estimate.json').write_text(json.dumps(record,indent=2)+'\n')
-# One fixed blue hue; the numbered table identifies even the smallest slices.
-colors=[colorsys.hls_to_rgb(210/360,.28+.50*i/14,.62) for i in range(15)]
-fig=plt.figure(figsize=(8.2,9.7),facecolor='white')
-fig.text(.04,.973,f'Components: ${parts_subtotal:.4f} / board',fontsize=18,weight='bold',color='#193e65')
-fig.text(.04,.945,'26 fitted components · 15 part types · 100-board quantity tiers · USD',fontsize=11)
-ax=fig.add_axes([.025,.57,.49,.35])
-wedges,_,percent_text=ax.pie([c['cost_per_board_usd'] for c in components],colors=colors,startangle=90,
- counterclock=False,autopct=lambda p:f'{p:.1f}%' if p>=4 else '',pctdistance=.72,
- wedgeprops={'linewidth':.25,'edgecolor':'white'},textprops={'fontsize':11,'weight':'bold'})
-for text,color in zip(percent_text,colors):
- text.set_color('white' if sum(color)/3<.52 else '#152c43')
-ax.set_xlim(-1.1,1.1);ax.set_ylim(-1.1,1.1)
-fig.text(.55,.87,'Parts subtotal / 100 boards',fontsize=11,color='#46617a')
-fig.text(.55,.831,f'${parts_subtotal*100:.2f}',fontsize=23,weight='bold',color='#193e65')
-fig.text(.55,.785,f'+ ${spares_order:.2f} estimator spares',fontsize=11)
-fig.text(.55,.748,f'= ${parts_order:.2f} estimated parts total',fontsize=11,weight='bold')
-fig.text(.55,.69,'Pie excludes PCB fabrication, SMT\nassembly, freight and taxes.\nThose are included in the landed\nboard estimate of $3.71.',fontsize=11,linespacing=1.5,va='top')
-table=fig.add_axes([.04,.145,.92,.405]);table.axis('off')
-table.text(.00,1.04,'#',fontsize=11,weight='bold')
-table.text(.075,1.04,'References / part [LCSC]',fontsize=11,weight='bold')
-table.text(.70,1.04,'Qty',fontsize=11,weight='bold',ha='right')
-table.text(.87,1.04,'USD/board',fontsize=11,weight='bold',ha='right')
-table.text(1,1.04,'Share',fontsize=11,weight='bold',ha='right')
-for i,(c,color) in enumerate(zip(components,colors)):
- y=.965-i/15
- if i%2==0:table.add_patch(Rectangle((-.01,y-.026),1.02,.063,color='#f0f5fa',zorder=-1))
- table.text(.00,y,str(i+1),fontsize=10.5,va='center')
- table.add_patch(Rectangle((.038,y-.014),.022,.028,color=color))
- table.text(.075,y,labels[c['lcsc']]+f" [{c['lcsc']}]",fontsize=10.5,va='center')
- table.text(.70,y,str(c['quantity_per_board']),fontsize=10.5,ha='right',va='center')
- table.text(.87,y,f"${c['cost_per_board_usd']:.4f}",fontsize=10.5,ha='right',va='center')
- table.text(1,y,f"{c['cost_per_board_usd']/parts_subtotal*100:.2f}%",fontsize=10.5,ha='right',va='center')
-fig.text(.04,.105,f'BOM ${parts_subtotal*100:.2f} + estimated spares ${spares_order:.2f} = ${parts_order:.2f} / 100 boards.',fontsize=10)
-fig.text(.04,.081,'Clockwise slices follow table order from 12 o’clock. JP1 / test pads are not assembled.',fontsize=9.5)
-fig.text(.04,.057,'Pigtail, packaging and programming/testing: TBD. Packaged COGS is not finalized.',fontsize=9.5)
-fig.text(.04,.033,'Source: tsci estimate, price table 2026-11-12. Planning prices, not a checkout quote.',fontsize=9.5)
-fig.savefig(out/'cost-breakdown.png',dpi=240)
+# Reference-style cost page: a compact grouped pie/legend and order-line table.
+# All shades use the same blue hue; the full BOM stays in the supporting data.
+colors=[colorsys.hls_to_rgb(210/360,.28+.50*i/(len(groups)-1),.62) for i in range(len(groups))]
+fig=plt.figure(figsize=(8.5,11),facecolor='white')
+fig.text(.07,.952,'tscircuit',fontsize=10,weight='bold',color='#193e65')
+fig.text(.195,.952,'Handbook',fontsize=8,color='#46617a')
+fig.text(.93,.952,'PRODUCT PROPOSAL  /  COST BREAKDOWN',fontsize=7,ha='right',color='#193e65')
+fig.add_artist(plt.Line2D([.07,.93],[.935,.935],transform=fig.transFigure,color='#c5d3e1',lw=.7))
+fig.text(.07,.902,'Cost breakdown, 100 units',fontsize=22,weight='bold',color='#1e3042')
+fig.text(.07,.877,'Offline tsci estimate · 100 assembled boards · USD · assumed US delivery',fontsize=9.5,color='#46617a')
+fig.text(.07,.84,f'Estimated landed board: ${board:.2f} each   (order total ${grand:.2f})',fontsize=11,weight='bold')
+ax=fig.add_axes([.055,.435,.46,.36])
+wedges,_,percent_text=ax.pie([g['total'] for g in groups],colors=colors,startangle=90,
+ counterclock=False,autopct=lambda p:f'{p:.1f}%' if p>=6 else '',pctdistance=.72,
+ wedgeprops={'linewidth':.6,'edgecolor':'white'},textprops={'fontsize':10.5,'weight':'bold'})
+for text,color in zip(percent_text,colors):text.set_color('white' if sum(color)/3<.52 else '#152c43')
+legend=fig.add_axes([.56,.465,.38,.295]);legend.axis('off')
+legend.set_xlim(0,1);legend.set_ylim(0,1)
+legend.text(.0,1.04,'Item',fontsize=9.5,weight='bold',color='#46617a')
+legend.text(.81,1.04,'Per board',fontsize=9.5,weight='bold',ha='right',color='#46617a')
+legend.text(1,1.04,'Share',fontsize=9.5,weight='bold',ha='right',color='#46617a')
+legend.plot([0,1],[1,1],color='#b9cbdc',lw=.7)
+for i,(g,color) in enumerate(zip(groups,colors)):
+ y=.92-i*.105
+ legend.add_patch(Rectangle((0,y-.013),.034,.026,color=color))
+ legend.text(.055,y,g['label'],fontsize=9.5,va='center',linespacing=1.12)
+ legend.text(.81,y,f"${g['total']/100:.4f}",fontsize=9.5,ha='right',va='center')
+ legend.text(1,y,f"{g['total']/grand*100:.1f}%",fontsize=9.5,ha='right',va='center')
+legend.plot([0,1],[.095,.095],color='#b9cbdc',lw=.7)
+legend.text(.055,.035,'Total',fontsize=9.5,weight='bold')
+legend.text(.81,.035,f'${grand/100:.4f}',fontsize=9.5,weight='bold',ha='right')
+legend.text(1,.035,'100%',fontsize=9.5,weight='bold',ha='right')
+fig.text(.07,.405,'Estimated order lines (100 boards)',fontsize=11,weight='bold',color='#1e3042')
+table=fig.add_axes([.07,.15,.86,.235]);table.axis('off')
+table.set_xlim(0,1);table.set_ylim(0,1)
+table.text(0,1.0,'Line',fontsize=9.5,weight='bold',color='#46617a')
+table.text(.81,1.0,'Order',fontsize=9.5,weight='bold',ha='right',color='#46617a')
+table.text(1,1.0,'Per board',fontsize=9.5,weight='bold',ha='right',color='#46617a')
+table.plot([0,1],[.95,.95],color='#b9cbdc',lw=.7)
+for i,(name,value,bold) in enumerate(order_lines):
+ y=.875-i*.088
+ weight='bold' if bold else 'normal'
+ table.text(0,y,name,fontsize=9.4,weight=weight,va='center')
+ table.text(.81,y,f'${value:,.2f}',fontsize=9.4,weight=weight,ha='right',va='center')
+ table.text(1,y,f'${value/100:.4f}',fontsize=9.4,weight=weight,ha='right',va='center')
+ if bold:table.plot([0,1],[y-.04,y-.04],color='#b9cbdc',lw=.7)
+fig.text(.07,.122,'All 26 fitted components are accounted for; the supporting data retains the full supplier BOM.',fontsize=8.5,color='#46617a')
+fig.text(.07,.105,'US DDP assumptions: 35% duty, 8.625% sales tax and a 1 kg shipment. Not a checkout quote.',fontsize=8.5,color='#46617a')
+fig.text(.07,.088,'Pigtail, packaging and programming/testing: TBD. No assumed labor charge has been added.',fontsize=8.5,color='#46617a')
+fig.text(.07,.071,'Per-board values use four decimals so the grouped costs reconcile to the order total.',fontsize=8.5,color='#46617a')
+fig.add_artist(plt.Line2D([.07,.93],[.052,.052],transform=fig.transFigure,color='#c5d3e1',lw=.7))
+fig.text(.07,.032,'Concept  /  Renders  /  Alternatives  /  Pricing  /  Decision',fontsize=7,color='#46617a')
+fig.text(.93,.032,'5 OF 9',fontsize=7,ha='right',color='#46617a')
+fig.savefig(out/'cost-breakdown.png',dpi=220)
 fig.savefig(out/'cost-breakdown.pdf')
 plt.close(fig)
 D='12 Dec 2026'
@@ -129,17 +170,8 @@ p.draw_rect(fitz.Rect(77,569,103,587),color=(.3,.3,.3),fill=(.88,.88,.88))
 for j,col in enumerate([(0.7,.12,.12),(.1,.1,.1),(.16,.5,.24),(.25,.4,.7)]):p.draw_line(fitz.Point(103,572+j*4),fitz.Point(233+j*8,572+j*4),color=col,width=1.8)
 p.insert_text((279,581),'Load cell / USB cable / enclosure excluded',fontsize=8,color=(.2,.2,.2))
 pdf[2].insert_image(fitz.Rect(52,150,560,594),filename=str(root/'output/3d/usb-c-load-cell-top.png'),keep_proportion=True)
-# A full-page component chart keeps all 15 rows legible, following the reference's
-# pie-plus-table structure. Its content and numbers are independently generated.
-cost_page=fitz.open();p=cost_page.new_page(width=612,height=792)
-p.insert_text((44,35),'tscircuit  Handbook',fontsize=9,color=(.10,.22,.36))
-p.draw_line(fitz.Point(44,47),fitz.Point(568,47),color=(.78,.84,.90),width=.6)
-p.insert_text((44,78),'Board component cost breakdown',fontsize=22,color=(.10,.20,.32))
-p.insert_text((44,99),'USB-C Load Cell Controller · 100-board estimate · USD',fontsize=10,color=(.22,.32,.42))
-chart_pdf=fitz.open(out/'cost-breakdown.pdf')
-p.show_pdf_page(fitz.Rect(44,111,568,744),chart_pdf,0,keep_proportion=True)
-p.insert_text((44,774),'Concept  /  Renders  /  Pricing  /  Decision  /  Alternatives',fontsize=7,color=(.25,.35,.45))
-p.insert_text((532,774),'5 OF 9',fontsize=7,color=(.25,.35,.45))
+# Use the reference-style cost page; the decision page remains untouched.
+cost_page=fitz.open(out/'cost-breakdown.pdf')
 pdf.delete_page(4);pdf.insert_pdf(cost_page,start_at=4)
 image_dir=root/'research/proposal/images'
 pdf[6].insert_image(fitz.Rect(52,302,560,585),filename=str(image_dir/'openscale.jpg'),keep_proportion=True)

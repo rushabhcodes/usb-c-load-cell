@@ -191,6 +191,131 @@
   "component_subtotal_per_board_usd": 1.2986,
   "estimator_spares_per_100_boards_usd": 1.14,
   "estimated_parts_total_per_100_boards_usd": 131,
+  "board_cost_groups": [
+    {
+      "label": "Shipping, duties\n& taxes",
+      "total": 146.41,
+      "references": []
+    },
+    {
+      "label": "PCB fab + assembly",
+      "total": 93.96,
+      "references": []
+    },
+    {
+      "label": "MCU: CH552E (U1)",
+      "total": 33.51,
+      "references": [
+        "U1"
+      ]
+    },
+    {
+      "label": "ADC: HX711 (U2)",
+      "total": 32.68,
+      "references": [
+        "U2"
+      ]
+    },
+    {
+      "label": "Connectors: J1, J2\nUSB-C / JST-SH",
+      "total": 32.19,
+      "references": [
+        "J1",
+        "J2"
+      ]
+    },
+    {
+      "label": "Passives + Q1\nR1\u2013R10, C1\u2013C10",
+      "total": 17.77,
+      "references": [
+        "C2",
+        "C3",
+        "C4",
+        "C5",
+        "C6",
+        "C8",
+        "C9",
+        "C10",
+        "C7",
+        "Q1",
+        "R6",
+        "R7",
+        "R10",
+        "C1",
+        "R8",
+        "R9",
+        "R4",
+        "R1",
+        "R2",
+        "R5",
+        "R3"
+      ]
+    },
+    {
+      "label": "USB ESD: USBLC6\n(U3)",
+      "total": 13.71,
+      "references": [
+        "U3"
+      ]
+    },
+    {
+      "label": "Estimated spares",
+      "total": 1.14,
+      "references": []
+    }
+  ],
+  "order_cost_lines": [
+    {
+      "label": "Parts (BOM, including estimated spares)",
+      "order_usd": 131,
+      "per_board_usd": 1.31
+    },
+    {
+      "label": "PCB fabrication",
+      "order_usd": 17.97,
+      "per_board_usd": 0.1797
+    },
+    {
+      "label": "Small-board deburring fee",
+      "order_usd": 2,
+      "per_board_usd": 0.02
+    },
+    {
+      "label": "SMT assembly (setup, stencil, loading, placement)",
+      "order_usd": 73.99,
+      "per_board_usd": 0.7399
+    },
+    {
+      "label": "Merchandise subtotal",
+      "order_usd": 224.96,
+      "per_board_usd": 2.2496
+    },
+    {
+      "label": "Shipping (DHL Express, 1 kg assumed)",
+      "order_usd": 40.75,
+      "per_board_usd": 0.4075
+    },
+    {
+      "label": "Import duties (35% of merchandise)",
+      "order_usd": 78.74,
+      "per_board_usd": 0.7874
+    },
+    {
+      "label": "Duty / tax disbursement fee",
+      "order_usd": 7.52,
+      "per_board_usd": 0.0752
+    },
+    {
+      "label": "Sales tax (8.625% of merchandise)",
+      "order_usd": 19.4,
+      "per_board_usd": 0.194
+    },
+    {
+      "label": "Grand total",
+      "order_usd": 371.37,
+      "per_board_usd": 3.7137
+    }
+  ],
   "packaged_unit_cogs": null,
   "twice_cogs_target": null,
   "proposed_retail": 19.99,
@@ -200,6 +325,6 @@
     "Packaging",
     "Programming and functional testing"
   ],
-  "basis": "Offline tsci Standard estimate; 1.0 kg shipment; default US DDP/tax assumptions, not a checkout quote. Component pie uses exact 100-board quantity tiers. Estimated spares are shown separately. Accessories, packaging and programming/test costs are TBD; no assumed labor charge or contingency is included in COGS.",
+  "basis": "Offline tsci Standard estimate; 1.0 kg shipment; default US DDP/tax assumptions, not a checkout quote. Pie shows the full landed board estimate in eight groups. All 26 fitted components are covered; exact supplier prices remain in component_lines. Accessories, packaging and programming/testing are TBD; no assumed labor charge or contingency is added.",
   "first_100_sales_and_decision": "left blank at user request"
 }

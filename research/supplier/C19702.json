@@ -1,0 +1,17 @@
+{
+  "query": "C19702",
+  "results": [
+    {
+      "source": "jlcpcb",
+      "lcsc": 19702,
+      "mfr": "CL10A106KP8NNNC",
+      "package": "0603",
+      "description": "10V 10uF X5R ±10% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS",
+      "is_basic": true,
+      "is_preferred": false,
+      "stock": null,
+      "price": 0.0297,
+      "stock_checked_at": "2026-11-03T21:33:49.000Z"
+    }
+  ]
+}

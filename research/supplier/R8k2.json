@@ -1,0 +1,16 @@
+{
+  "query": "0603WAF8201T5E",
+  "results": [
+    {
+      "source": "jlcpcb",
+      "lcsc": 25981,
+      "mfr": "0603WAF8201T5E",
+      "package": "0603",
+      "is_basic": true,
+      "is_preferred": false,
+      "description": "-55℃~+155℃ 100mW 75V 8.2kΩ Thick Film Resistor ±1% ±100ppm/℃ 0603 Chip Resistor - Surface Mount ROHS",
+      "stock": 431578,
+      "price": 0.0035
+    }
+  ]
+}

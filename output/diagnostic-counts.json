@@ -1,0 +1,9 @@
+{
+  "schematic_sheet_styling_warning": 1,
+  "source_refdes_convention_warning": 3,
+  "source_pin_missing_trace_warning": 2,
+  "source_no_power_pin_defined_warning": 3,
+  "source_no_ground_pin_defined_warning": 2,
+  "source_component_availability_warning": 23,
+  "supplier_footprint_mismatch_warning": 21
+}

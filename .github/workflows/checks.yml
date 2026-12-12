@@ -1,0 +1,20 @@
+name: Circuit checks
+on: [push, pull_request]
+jobs:
+  circuit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --global bun@1.4.5
+      - run: bun install --frozen-lockfile
+      - run: bun run typecheck
+      - run: bun run check:netlist
+      - run: bun run build
+      - run: bun test tests/circuit.test.ts
+      - run: bun run snapshot --test
+      - run: bun run check:shorts
+      - run: bun run check:pcb-style

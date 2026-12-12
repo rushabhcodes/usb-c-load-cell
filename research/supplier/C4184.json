@@ -1,0 +1,17 @@
+{
+  "query": "C4184",
+  "results": [
+    {
+      "source": "jlcpcb",
+      "lcsc": 4184,
+      "mfr": "0603WAF2002T5E",
+      "package": "0603",
+      "description": "-55℃~+155℃ 100mW 20kΩ 75V Thick Film Resistor ±1% ±100ppm/℃ 0603 Chip Resistor - Surface Mount ROHS",
+      "is_basic": true,
+      "is_preferred": false,
+      "stock": null,
+      "price": 0.0022,
+      "stock_checked_at": "2026-11-04T01:30:46.000Z"
+    }
+  ]
+}

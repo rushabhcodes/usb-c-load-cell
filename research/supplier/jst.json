@@ -1,0 +1,27 @@
+{
+  "query": "SM04B-SRSS-TB",
+  "results": [
+    {
+      "source": "jlcpcb",
+      "lcsc": 160404,
+      "mfr": "SM04B-SRSS-TB(LF)(SN)",
+      "package": "SMD,P=1mm,卧贴",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "-25℃~+85℃ 1 1A 1mm 1x4P 2.9mm 4 4.32mm 4P 50V 6mm Auxiliary Solder Pin Copper alloy PA SH Surface Mount, Right Angle Tin UL94V-0 White SMD,P=1mm,卧贴 Wire To Board Connector ROHS",
+      "stock": 33357,
+      "price": 0.2151
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 51940130,
+      "mfr": "XY-SM04B-SRSS-TB",
+      "package": "SMD,P=1mm,卧贴",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "-25℃~+85℃ 1 1A 1mm 1x4P 4 4P 50V Brass LCP Surface Mount, Right Angle Tin UL94V-0 SMD,P=1mm,卧贴 Wire To Board Connector ROHS",
+      "stock": 14208,
+      "price": 0.0394
+    }
+  ]
+}

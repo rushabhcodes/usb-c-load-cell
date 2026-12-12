@@ -1,0 +1,16 @@
+{
+  "query": "CH552E",
+  "results": [
+    {
+      "source": "jlcpcb",
+      "lcsc": 967938,
+      "mfr": "CH552E",
+      "package": "MSOP-10",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "16KB 24MHz 3.3V~5V 51 Family 8bit FLASH MSOP-10 Microcontrollers (MCU/MPU/SOC) ROHS",
+      "stock": 7771,
+      "price": 0.536
+    }
+  ]
+}

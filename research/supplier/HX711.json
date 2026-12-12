@@ -1,0 +1,27 @@
+{
+  "query": "HX711",
+  "results": [
+    {
+      "source": "jlcpcb",
+      "lcsc": 6705483,
+      "mfr": "HX711",
+      "package": "SOP-16",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "-40℃~+85℃ 1.4mA 10Hz、80Hz 1MHz~20MHz、11.0592MHz 2 2.6V~5.5V 20mV、40mV、80mV 24 Built-in External、Built-in SPI Support Yes SOP-16 Analog to Digital Converters (ADC) ROHS",
+      "stock": 188065,
+      "price": 0.5044
+    },
+    {
+      "source": "jlcpcb",
+      "lcsc": 43656,
+      "mfr": "HX711",
+      "package": "SOP-16",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "-40℃~+85℃ 10Hz 10Hz、80Hz 1MHz~20MHz、11.0592MHz 2 2.6V~5.5V 20mV、40mV 24 2uA External、Built-in Serial port Support Yes SOP-16 Analog to Digital Converters (ADC) ROHS",
+      "stock": 315,
+      "price": 0.6229
+    }
+  ]
+}

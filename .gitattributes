@@ -1,0 +1,3 @@
+# Preserve byte-exact generated Intel HEX and assembly CSV files with CRLF.
+*.hex -text whitespace=cr-at-eol
+*.csv -text whitespace=cr-at-eol

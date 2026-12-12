@@ -1,0 +1,8 @@
+boards,assembly,shipment_kg_assumed,fabrication_usd,assembly_and_parts_usd,landed_total_usd,landed_low_usd,landed_high_usd,landed_per_board_usd
+2,economic,0.5,4.05,32.33,82.32,72.91,92.1,41.16
+5,economic,0.5,4.05,38.73,91.6,81.34,102.21,18.32
+10,economic,0.5,7.05,47.1,108.07,96.74,119.77,10.81
+20,economic,0.5,11.63,66.15,142.29,123.66,161.29,7.11
+50,economic,0.75,14.01,108.63,216.71,189.19,245.92,4.33
+100,standard,1,17.97,204.99,371.37,330.85,414.48,3.71
+200,standard,1.5,25.89,335.21,590.91,524.79,661.66,2.95

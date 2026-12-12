@@ -51,12 +51,16 @@ export const HX711 = (props: ChipProps<typeof pinLabels>) => {
 <smtpad portHints={["pin11"]} pcbX="1.905mm" pcbY="2.872486mm" width="0.5599938mm" height="1.7450054mm" radius="0.2799969mm" shape="pill" />
 <smtpad portHints={["pin10"]} pcbX="3.175mm" pcbY="2.872486mm" width="0.5599938mm" height="1.7450054mm" radius="0.2799969mm" shape="pill" />
 <smtpad portHints={["pin9"]} pcbX="4.445mm" pcbY="2.872486mm" width="0.5599938mm" height="1.7450054mm" radius="0.2799969mm" shape="pill" />
-<silkscreenpath route={[{"x":-5.076190000000111,"y":-1.7713960000000952},{"x":-5.076190000000111,"y":1.7713959999999815},{"x":5.076189999999997,"y":1.7713959999999815},{"x":5.076189999999997,"y":-1.7713960000000952},{"x":-5.076190000000111,"y":-1.7713960000000952}]} />
 <silkscreencircle pcbX="-4.445mm" pcbY="-1.019048mm" radius="0.150114mm" />
 <silkscreencircle pcbX="-5.177282mm" pcbY="-2.872486mm" radius="0.150114mm" />
-<silkscreentext text="{NAME}" pcbX="-0.127mm" pcbY="4.4544mm" anchorAlignment="center" fontSize="1mm" />
 <courtyardoutline outline={[{"x":-5.249990000000025,"y":3.9949887000001354},{"x":5.249990000000025,"y":3.9949887000001354},{"x":5.249990000000025,"y":-3.9949887000001354},{"x":-5.249990000000025,"y":-3.9949887000001354},{"x":-5.249990000000025,"y":3.9949887000001354}]} />
       </footprint>}
+      cadModel={{
+        objUrl: "https://modelcdn.tscircuit.com/easyeda_models/assets/C43656.obj?uuid=07126628bc464d5389bb996c52812f54",
+        stepUrl: "https://modelcdn.tscircuit.com/easyeda_models/assets/C43656.step?uuid=07126628bc464d5389bb996c52812f54",
+        pcbRotationOffset: 90,
+        modelOriginPosition: { x: -0.000012700000070253736, y: 0, z: 0.000575 },
+      }}
       {...props}
     />
   )

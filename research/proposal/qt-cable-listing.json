@@ -1,0 +1,21 @@
+{
+  "@context": "http://schema.org",
+  "@type": "Product",
+  "name": "STEMMA QT / Qwiic JST SH 4-pin Cable - 100mm Long",
+  "description": "This 4-wire cable is a little over 100mm / 4&quot; long and fitted with JST-SH female 4-pin connectors on both ends. Compared with the chunkier JST-PH these are 1mm pitch instead of 2mm, but still have a nice latching feel, while being easy to insert and remove.",
+  "sku": 4210,
+  "image": [
+    "https://cdn-shop.adafruit.com//970x728/4210-00.jpg",
+    "https://cdn-shop.adafruit.com//970x728/4210-01.jpg",
+    "https://cdn-shop.adafruit.com//970x728/4210-02.jpg"
+  ],
+  "offers": {
+    "@type": "Offer",
+    "availability": "http://schema.org/OutOfStock",
+    "price": 0.95,
+    "priceCurrency": "USD",
+    "itemCondition": "http://schema.org/NewCondition",
+    "url": "https://adafruit.com/product/4210",
+    "description": "This 4-wire cable is a little over 100mm / 4&quot; long and fitted with JST-SH female 4-pin connectors on both ends. Compared with the chunkier JST-PH these are 1mm pitch instead of 2mm, but still have a nice latching feel, while being easy to insert and remove.This cable can be used with Qwiic boards, to easily connect sensors and drivers from one board to the other. The cables are made symmetrically so don&#39;t worry about which side goes where! When used with Qwiic the colors are:Red - 3.3VDC PowerBlack - GroundBlue - I2C SDA DataYellow - I2C SCL ClockFor more information about JST SH connectors, visit the JST website"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Product",
+  "name": "SparkFun OpenScale",
+  "description": "Transform a standard load cell into a complete, long-term weighing system featuring a 24-bit ADC and a simple serial configuration menu.",
+  "image": "https://www.sparkfun.com/media/catalog/product/1/3/13261-01.jpg?optimize=low&bg-color=255,255,255&fit=bounds&height=&width=",
+  "offers": [
+    {
+      "@type": "Offer",
+      "priceCurrency": "USD",
+      "price": 29.71,
+      "seller": {
+        "@type": "Organization",
+        "name": "SparkFun Electronics"
+      },
+      "url": "https://www.sparkfun.com/sparkfun-openscale.html"
+    }
+  ],
+  "url": "https://www.sparkfun.com/sparkfun-openscale.html",
+  "sku": "SEN-13261",
+  "mpn": "SEN-13261"
+}

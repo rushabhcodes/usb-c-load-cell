@@ -1,0 +1,26 @@
+{
+  "currency": "USD",
+  "quantity": 100,
+  "board_estimate": {
+    "key": "grand_total",
+    "label": "Grand total",
+    "total": 371.37,
+    "lowTotal": 330.85,
+    "highTotal": 414.48,
+    "perBoard": 3.71,
+    "perBoardUnit": "assembled_board"
+  },
+  "cost_lines": {
+    "Assembled board (landed estimate)": 3.71,
+    "JST-SH pigtail allowance": 0.45,
+    "ESD bag / label / card": 0.3,
+    "Programming / functional-test allowance": 0.75,
+    "Board cost contingency (10%)": 0.37
+  },
+  "packaged_unit_cogs": 5.58,
+  "twice_cogs_target": 11.16,
+  "proposed_retail": 19.99,
+  "proposed_price_half": 9.995,
+  "basis": "Offline tsci JLCPCB Standard estimate; 1.0 kg shipment assumption; default US DDP/tax model, not a checkout quote. Accessory, packaging and test lines are planning allowances. Development, prototypes, tooling, selling fees and outbound fulfillment excluded.",
+  "first_100_sales_and_decision": "left blank at user request"
+}

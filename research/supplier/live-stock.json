@@ -1,0 +1,396 @@
+{
+  "checked_at_utc": "2026-12-12T13:06:51.228610+00:00",
+  "note": "Live LCSC listing quantities. LCSC inventory is not a JLCPCB assembly allocation. No order or reservation.",
+  "parts": [
+    {
+      "code": "C967938",
+      "url": "https://www.lcsc.com/product-detail/C967938.html",
+      "mpn": "CH552E",
+      "brand": {
+        "@type": "Brand",
+        "name": "WCH"
+      },
+      "availability": "http://schema.org/InStock",
+      "stock": 7771,
+      "offer": {
+        "@type": "Offer",
+        "url": "https://www.lcsc.com/product-detail/C967938.html",
+        "priceCurrency": "USD",
+        "price": 0.2895,
+        "itemCondition": "http://schema.org/NewCondition",
+        "availability": "http://schema.org/InStock",
+        "inventoryLevel": 7771,
+        "seller": {
+          "@type": "Organization",
+          "name": "LCSC Electronics",
+          "url": "https://www.lcsc.com/"
+        },
+        "description": ""
+      }
+    },
+    {
+      "code": "C43656",
+      "url": "https://www.lcsc.com/product-detail/C43656.html",
+      "mpn": "HX711",
+      "brand": {
+        "@type": "Brand",
+        "name": "Avia Semicon (Xiamen)"
+      },
+      "availability": "http://schema.org/InStock",
+      "stock": 313,
+      "offer": {
+        "@type": "Offer",
+        "url": "https://www.lcsc.com/product-detail/C43656.html",
+        "priceCurrency": "USD",
+        "price": 0.2836,
+        "itemCondition": "http://schema.org/NewCondition",
+        "availability": "http://schema.org/InStock",
+        "inventoryLevel": 313,
+        "seller": {
+          "@type": "Organization",
+          "name": "LCSC Electronics",
+          "url": "https://www.lcsc.com/"
+        },
+        "description": ""
+      }
+    },
+    {
+      "code": "C165948",
+      "url": "https://www.lcsc.com/product-detail/C165948.html",
+      "mpn": "TYPE-C-31-M-12",
+      "brand": {
+        "@type": "Brand",
+        "name": "Korean Hroparts Elec"
+      },
+      "availability": "http://schema.org/InStock",
+      "stock": 177330,
+      "offer": {
+        "@type": "Offer",
+        "url": "https://www.lcsc.com/product-detail/C165948.html",
+        "priceCurrency": "USD",
+        "price": 0.0975,
+        "itemCondition": "http://schema.org/NewCondition",
+        "availability": "http://schema.org/InStock",
+        "inventoryLevel": 177330,
+        "seller": {
+          "@type": "Organization",
+          "name": "LCSC Electronics",
+          "url": "https://www.lcsc.com/"
+        },
+        "description": ""
+      }
+    },
+    {
+      "code": "C7519",
+      "url": "https://www.lcsc.com/product-detail/C7519.html",
+      "mpn": "USBLC6-2SC6",
+      "brand": {
+        "@type": "Brand",
+        "name": "ST"
+      },
+      "availability": "http://schema.org/InStock",
+      "stock": 1420,
+      "offer": {
+        "@type": "Offer",
+        "url": "https://www.lcsc.com/product-detail/C7519.html",
+        "priceCurrency": "CNY",
+        "price": 0.6178,
+        "itemCondition": "http://schema.org/NewCondition",
+        "availability": "http://schema.org/InStock",
+        "inventoryLevel": 1420,
+        "seller": {
+          "@type": "Organization",
+          "name": "LCSC Electronics",
+          "url": "https://www.lcsc.com/"
+        },
+        "description": ""
+      }
+    },
+    {
+      "code": "C8542",
+      "url": "https://www.lcsc.com/product-detail/C8542.html",
+      "mpn": "SS8550 Y2(RANGE:200-350)",
+      "brand": {
+        "@type": "Brand",
+        "name": "JSCJ"
+      },
+      "availability": "http://schema.org/InStock",
+      "stock": 773850,
+      "offer": {
+        "@type": "Offer",
+        "url": "https://www.lcsc.com/product-detail/C8542.html",
+        "priceCurrency": "USD",
+        "price": 0.0078,
+        "itemCondition": "http://schema.org/NewCondition",
+        "availability": "http://schema.org/InStock",
+        "inventoryLevel": 773850,
+        "seller": {
+          "@type": "Organization",
+          "name": "LCSC Electronics",
+          "url": "https://www.lcsc.com/"
+        },
+        "description": ""
+      }
+    },
+    {
+      "code": "C160404",
+      "url": "https://www.lcsc.com/product-detail/C160404.html",
+      "mpn": "SM04B-SRSS-TB(LF)(SN)",
+      "brand": {
+        "@type": "Brand",
+        "name": "JST"
+      },
+      "availability": "http://schema.org/InStock",
+      "stock": 80165,
+      "offer": {
+        "@type": "Offer",
+        "url": "https://www.lcsc.com/product-detail/C160404.html",
+        "priceCurrency": "USD",
+        "price": 0.1328,
+        "itemCondition": "http://schema.org/NewCondition",
+        "availability": "http://schema.org/InStock",
+        "inventoryLevel": 80165,
+        "seller": {
+          "@type": "Organization",
+          "name": "LCSC Electronics",
+          "url": "https://www.lcsc.com/"
+        },
+        "description": ""
+      }
+    },
+    {
+      "code": "C23186",
+      "url": "https://www.lcsc.com/product-detail/C23186.html",
+      "mpn": "0603WAF5101T5E",
+      "brand": {
+        "@type": "Brand",
+        "name": "UNI-ROYAL"
+      },
+      "availability": "http://schema.org/InStock",
+      "stock": 8896400,
+      "offer": {
+        "@type": "Offer",
+        "url": "https://www.lcsc.com/product-detail/C23186.html",
+        "priceCurrency": "USD",
+        "price": 0.0007,
+        "itemCondition": "http://schema.org/NewCondition",
+        "availability": "http://schema.org/InStock",
+        "inventoryLevel": 8896400,
+        "seller": {
+          "@type": "Organization",
+          "name": "LCSC Electronics",
+          "url": "https://www.lcsc.com/"
+        },
+        "description": ""
+      }
+    },
+    {
+      "code": "C4184",
+      "url": "https://www.lcsc.com/product-detail/C4184.html",
+      "mpn": "0603WAF2002T5E",
+      "brand": {
+        "@type": "Brand",
+        "name": "UNI-ROYAL"
+      },
+      "availability": "http://schema.org/InStock",
+      "stock": 2132300,
+      "offer": {
+        "@type": "Offer",
+        "url": "https://www.lcsc.com/product-detail/C4184.html",
+        "priceCurrency": "USD",
+        "price": 0.001,
+        "itemCondition": "http://schema.org/NewCondition",
+        "availability": "http://schema.org/InStock",
+        "inventoryLevel": 2132300,
+        "seller": {
+          "@type": "Organization",
+          "name": "LCSC Electronics",
+          "url": "https://www.lcsc.com/"
+        },
+        "description": ""
+      }
+    },
+    {
+      "code": "C25981",
+      "url": "https://www.lcsc.com/product-detail/C25981.html",
+      "mpn": "0603WAF8201T5E",
+      "brand": {
+        "@type": "Brand",
+        "name": "UNI-ROYAL"
+      },
+      "availability": "http://schema.org/InStock",
+      "stock": 137000,
+      "offer": {
+        "@type": "Offer",
+        "url": "https://www.lcsc.com/product-detail/C25981.html",
+        "priceCurrency": "USD",
+        "price": 0.001,
+        "itemCondition": "http://schema.org/NewCondition",
+        "availability": "http://schema.org/InStock",
+        "inventoryLevel": 137000,
+        "seller": {
+          "@type": "Organization",
+          "name": "LCSC Electronics",
+          "url": "https://www.lcsc.com/"
+        },
+        "description": ""
+      }
+    },
+    {
+      "code": "C23162",
+      "url": "https://www.lcsc.com/product-detail/C23162.html",
+      "mpn": "0603WAF4701T5E",
+      "brand": {
+        "@type": "Brand",
+        "name": "UNI-ROYAL"
+      },
+      "availability": "http://schema.org/InStock",
+      "stock": 6052400,
+      "offer": {
+        "@type": "Offer",
+        "url": "https://www.lcsc.com/product-detail/C23162.html",
+        "priceCurrency": "USD",
+        "price": 0.0009,
+        "itemCondition": "http://schema.org/NewCondition",
+        "availability": "http://schema.org/InStock",
+        "inventoryLevel": 6052400,
+        "seller": {
+          "@type": "Organization",
+          "name": "LCSC Electronics",
+          "url": "https://www.lcsc.com/"
+        },
+        "description": ""
+      }
+    },
+    {
+      "code": "C25804",
+      "url": "https://www.lcsc.com/product-detail/C25804.html",
+      "mpn": "0603WAF1002T5E",
+      "brand": {
+        "@type": "Brand",
+        "name": "UNI-ROYAL"
+      },
+      "availability": "http://schema.org/InStock",
+      "stock": 6682400,
+      "offer": {
+        "@type": "Offer",
+        "url": "https://www.lcsc.com/product-detail/C25804.html",
+        "priceCurrency": "USD",
+        "price": 0.001,
+        "itemCondition": "http://schema.org/NewCondition",
+        "availability": "http://schema.org/InStock",
+        "inventoryLevel": 6682400,
+        "seller": {
+          "@type": "Organization",
+          "name": "LCSC Electronics",
+          "url": "https://www.lcsc.com/"
+        },
+        "description": ""
+      }
+    },
+    {
+      "code": "C22775",
+      "url": "https://www.lcsc.com/product-detail/C22775.html",
+      "mpn": "0603WAF1000T5E",
+      "brand": {
+        "@type": "Brand",
+        "name": "UNI-ROYAL"
+      },
+      "availability": "http://schema.org/InStock",
+      "stock": 5420700,
+      "offer": {
+        "@type": "Offer",
+        "url": "https://www.lcsc.com/product-detail/C22775.html",
+        "priceCurrency": "USD",
+        "price": 0.0008,
+        "itemCondition": "http://schema.org/NewCondition",
+        "availability": "http://schema.org/InStock",
+        "inventoryLevel": 5420700,
+        "seller": {
+          "@type": "Organization",
+          "name": "LCSC Electronics",
+          "url": "https://www.lcsc.com/"
+        },
+        "description": ""
+      }
+    },
+    {
+      "code": "C15849",
+      "url": "https://www.lcsc.com/product-detail/C15849.html",
+      "mpn": "CL10A105KB8NNNC",
+      "brand": {
+        "@type": "Brand",
+        "name": "Samsung Electro-Mechanics"
+      },
+      "availability": "http://schema.org/InStock",
+      "stock": 3031250,
+      "offer": {
+        "@type": "Offer",
+        "url": "https://www.lcsc.com/product-detail/C15849.html",
+        "priceCurrency": "USD",
+        "price": 0.0047,
+        "itemCondition": "http://schema.org/NewCondition",
+        "availability": "http://schema.org/InStock",
+        "inventoryLevel": 3031250,
+        "seller": {
+          "@type": "Organization",
+          "name": "LCSC Electronics",
+          "url": "https://www.lcsc.com/"
+        },
+        "description": ""
+      }
+    },
+    {
+      "code": "C14663",
+      "url": "https://www.lcsc.com/product-detail/C14663.html",
+      "mpn": "CC0603KRX7R9BB104",
+      "brand": {
+        "@type": "Brand",
+        "name": "YAGEO"
+      },
+      "availability": "http://schema.org/InStock",
+      "stock": 4000,
+      "offer": {
+        "@type": "Offer",
+        "url": "https://www.lcsc.com/product-detail/C14663.html",
+        "priceCurrency": "USD",
+        "price": 0.0023,
+        "itemCondition": "http://schema.org/NewCondition",
+        "availability": "http://schema.org/InStock",
+        "inventoryLevel": 4000,
+        "seller": {
+          "@type": "Organization",
+          "name": "LCSC Electronics",
+          "url": "https://www.lcsc.com/"
+        },
+        "description": ""
+      }
+    },
+    {
+      "code": "C19702",
+      "url": "https://www.lcsc.com/product-detail/C19702.html",
+      "mpn": "CL10A106KP8NNNC",
+      "brand": {
+        "@type": "Brand",
+        "name": "Samsung Electro-Mechanics"
+      },
+      "availability": "http://schema.org/InStock",
+      "stock": 1159980,
+      "offer": {
+        "@type": "Offer",
+        "url": "https://www.lcsc.com/product-detail/C19702.html",
+        "priceCurrency": "USD",
+        "price": 0.0054,
+        "itemCondition": "http://schema.org/NewCondition",
+        "availability": "http://schema.org/InStock",
+        "inventoryLevel": 1159980,
+        "seller": {
+          "@type": "Organization",
+          "name": "LCSC Electronics",
+          "url": "https://www.lcsc.com/"
+        },
+        "description": ""
+      }
+    }
+  ]
+}

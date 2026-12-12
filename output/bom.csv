@@ -1,27 +1,27 @@
-"Designator","Comment","Value","Footprint","JLCPCB Part #"
-"J1","TYPE-C-31-M-12","C165948","C165948","C165948"
-"U3","USBLC6-2SC6","C7519","C7519","C7519"
-"U1","CH552E","C967938","C967938","C967938"
-"U2","HX711","C43656","C43656","C43656"
-"Q1","SS8550 Y2(RANGE:200-350)","C8542","C8542","C8542"
-"J2","SM04B-SRSS-TB(LF)(SN)","C160404","C160404","C160404"
-"R1","5.1k","5.1k","res0603","C23186"
-"R2","5.1k","5.1k","res0603","C23186"
-"R3","20k","20k","res0603","C4184"
-"R4","8.2k","8.2k","res0603","C25981"
-"R5","4.7k","4.7k","res0603","C23162"
-"R6","10k","10k","res0603","C25804"
-"R7","10k","10k","res0603","C25804"
-"R8","100","100","res0603","C22775"
-"R9","100","100","res0603","C22775"
-"R10","10k","10k","res0603","C25804"
-"C1","1u","1u","cap0603_nonpolarized","C15849"
-"C2","100n","100n","cap0603_nonpolarized","C14663"
-"C3","100n","100n","cap0603_nonpolarized","C14663"
-"C4","100n","100n","cap0603_nonpolarized","C14663"
-"C5","100n","100n","cap0603_nonpolarized","C14663"
-"C6","100n","100n","cap0603_nonpolarized","C14663"
-"C7","10u","10u","cap0603_nonpolarized","C19702"
-"C8","100n","100n","cap0603_nonpolarized","C14663"
-"C9","100n","100n","cap0603_nonpolarized","C14663"
-"C10","100n","100n","cap0603_nonpolarized","C14663"
+Comment,Designator,Footprint,JLCPCB Part #
+TYPE-C-31-M-12,J1,supplier exact; see assembly drawing,C165948
+USBLC6-2SC6,U3,supplier exact; see assembly drawing,C7519
+CH552E,U1,supplier exact; see assembly drawing,C967938
+HX711,U2,supplier exact; see assembly drawing,C43656
+SS8550 Y2(RANGE:200-350),Q1,supplier exact; see assembly drawing,C8542
+SM04B-SRSS-TB(LF)(SN),J2,supplier exact; see assembly drawing,C160404
+0603WAF5101T5E,R1,supplier exact; see assembly drawing,C23186
+0603WAF5101T5E,R2,supplier exact; see assembly drawing,C23186
+0603WAF2002T5E,R3,supplier exact; see assembly drawing,C4184
+0603WAF8201T5E,R4,supplier exact; see assembly drawing,C25981
+0603WAF4701T5E,R5,supplier exact; see assembly drawing,C23162
+0603WAF1002T5E,R6,supplier exact; see assembly drawing,C25804
+0603WAF1002T5E,R7,supplier exact; see assembly drawing,C25804
+0603WAF1000T5E,R8,supplier exact; see assembly drawing,C22775
+0603WAF1000T5E,R9,supplier exact; see assembly drawing,C22775
+0603WAF1002T5E,R10,supplier exact; see assembly drawing,C25804
+CL10A105KB8NNNC,C1,supplier exact; see assembly drawing,C15849
+CC0603KRX7R9BB104,C2,supplier exact; see assembly drawing,C14663
+CC0603KRX7R9BB104,C3,supplier exact; see assembly drawing,C14663
+CC0603KRX7R9BB104,C4,supplier exact; see assembly drawing,C14663
+CC0603KRX7R9BB104,C5,supplier exact; see assembly drawing,C14663
+CC0603KRX7R9BB104,C6,supplier exact; see assembly drawing,C14663
+CL10A106KP8NNNC,C7,supplier exact; see assembly drawing,C19702
+CC0603KRX7R9BB104,C8,supplier exact; see assembly drawing,C14663
+CC0603KRX7R9BB104,C9,supplier exact; see assembly drawing,C14663
+CC0603KRX7R9BB104,C10,supplier exact; see assembly drawing,C14663

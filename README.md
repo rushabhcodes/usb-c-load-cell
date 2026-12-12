@@ -1,6 +1,6 @@
 # USB-C Load Cell Controller
 
-An unmanufactured CH552E + HX711 development prototype, captured and routed with tsCircuit. It connects one passive four-wire bridge through a JST-SH cable to USB-C. PCB target: 24 x 30 mm, two layers, four 2.2 mm mounting holes. This design is **not approved for manufacture**.
+An unmanufactured CH552E + HX711 development prototype, captured and routed with tsCircuit. It connects one passive four-wire bridge through a JST-SH cable to USB-C. The 24 x 30 mm, two-layer PCB has four 2.2 mm mounting holes and a USB access recess. The prototype fabrication package passes independent KiCad DRC with zero violations and zero unconnected items. Electrical performance remains untested.
 
 ```sh
 # Bun 1.4.5, tsCircuit 0.0.3341 (resolved versions in bun.lock)
@@ -15,11 +15,19 @@ bun run check:pcb-style
 bun run dev
 ```
 
-The single editable entrypoint is [index.circuit.tsx](index.circuit.tsx). Real CLI-generated [PCB snapshot](__snapshots__/index.circuit-pcb.snap.svg) and [schematic snapshot](__snapshots__/index.circuit-schematic.snap.svg) are committed. Download/open SVGs to zoom. [Review outputs](output) are derived from actual Circuit JSON, not drawn mockups.
+The single editable entrypoint is [index.circuit.tsx](index.circuit.tsx). [Retained native routes](routing) make the manufacturing geometry reproducible. Real CLI-generated [PCB snapshot](__snapshots__/index.circuit-pcb.snap.svg), [schematic snapshot](__snapshots__/index.circuit-schematic.snap.svg) and [3D snapshot](__snapshots__/index.circuit-3d.snap.png) are committed. Download/open SVGs to zoom. [Review outputs](output) are derived from actual Circuit JSON.
 
-[Design decisions](research/design-decisions.md), [datasheet references](research/references.md), [pin-to-net table](research/pin-net-table.md), [supplier BOM](research/bom.csv) and [validation record](research/validation.md) describe the implementation and its limits. Supplier search captures are cached observations, not assembly reservations or current quotes. Unverified supplier CAD redistribution terms prevent committing downloaded OBJ/STEP models; the generated board STEP is incomplete for enclosure/connector clearance review.
+[Download fabrication ZIP](output/usb-c-load-cell-gerbers.zip), [filled proposal PDF](output/proposal/USB-C-Load-Cell-Product-Proposal.pdf), [angled render](output/3d/usb-c-load-cell-angle.png) and [top render](output/3d/usb-c-load-cell-top.png). The PDF leaves the entire First 100 Sales & Decision page blank. At 100 units the USD planning estimate is $3.71 per landed assembled board, or $5.58 packaged with accessory/test allowances. [Cost evidence and shipping/tax assumptions](research/proposal) are explicit; these are not checkout quotes.
 
-Open gates include supplier footprint warnings and stock/assembly confirmation, USB impedance/return-path geometry, local bypass routing, sensor-side ESD, a qualified sensor/fixture, programming and boot recovery, power/suspend measurements, and electrical/DFM review. No prototype has been assembled, calibrated or measured. No orders, releases or merges are authorized by these artifacts.
+[Design decisions](research/design-decisions.md), [datasheet references](research/references.md), [pin-to-net table](research/pin-net-table.md), [supplier BOM](research/bom.csv) and [validation record](research/validation.md) describe the implementation and its limits. All 15 part types were in stock on live LCSC listings; assembly allocation is not reserved. Exact supplier footprints and remote package model references are retained; raw supplier CAD downloads are excluded from Git. The U3 reference-footprint warning is reviewed against ST's manufacturer land pattern.
+
+```sh
+# KiCad 9.0.2 with its system-Python pcbnew module, plus tsci on PATH
+bash scripts/fabrication-export.sh
+# Refill GND, run DRC, verify geometry/BOM/CPL and package the final Gerbers.
+```
+
+Before an assembly order, confirm supplier allocation and placement preview against the numbered assembly drawing. Physical acceptance still requires USB enumeration/current/suspend, boot recovery, ADC timing, sensor noise/calibration and ESD measurements. No prototype has been assembled, calibrated or measured. No orders, releases or merges have been made.
 
 The [firmware](firmware/README.md) implements a bounded CDC protocol and HX711 reader; the [Python library/CLI](host/README.md) supports discovery, raw/CSV streaming, tare and signed calibration. These are compiled/tested development sources; physical USB, ADC timing, suspend current and calibration are unverified.
 

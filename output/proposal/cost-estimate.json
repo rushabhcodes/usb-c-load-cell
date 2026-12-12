@@ -10,17 +10,196 @@
     "perBoard": 3.71,
     "perBoardUnit": "assembled_board"
   },
-  "cost_lines": {
-    "Assembled board (landed estimate)": 3.71,
-    "JST-SH pigtail allowance": 0.45,
-    "ESD bag / label / card": 0.3,
-    "Programming / functional-test allowance": 0.75,
-    "Board cost contingency (10%)": 0.37
-  },
-  "packaged_unit_cogs": 5.58,
-  "twice_cogs_target": 11.16,
+  "component_lines": [
+    {
+      "references": [
+        "U1"
+      ],
+      "mpn": "CH552E",
+      "lcsc": "C967938",
+      "quantity_per_board": 1,
+      "unit_price_usd": 0.3351,
+      "price_tier_min_quantity": 100,
+      "cost_per_board_usd": 0.3351
+    },
+    {
+      "references": [
+        "U2"
+      ],
+      "mpn": "HX711",
+      "lcsc": "C43656",
+      "quantity_per_board": 1,
+      "unit_price_usd": 0.3268,
+      "price_tier_min_quantity": 100,
+      "cost_per_board_usd": 0.3268
+    },
+    {
+      "references": [
+        "J2"
+      ],
+      "mpn": "SM04B-SRSS-TB(LF)(SN)",
+      "lcsc": "C160404",
+      "quantity_per_board": 1,
+      "unit_price_usd": 0.174,
+      "price_tier_min_quantity": 50,
+      "cost_per_board_usd": 0.174
+    },
+    {
+      "references": [
+        "J1"
+      ],
+      "mpn": "TYPE-C-31-M-12",
+      "lcsc": "C165948",
+      "quantity_per_board": 1,
+      "unit_price_usd": 0.1479,
+      "price_tier_min_quantity": 50,
+      "cost_per_board_usd": 0.1479
+    },
+    {
+      "references": [
+        "U3"
+      ],
+      "mpn": "USBLC6-2SC6",
+      "lcsc": "C7519",
+      "quantity_per_board": 1,
+      "unit_price_usd": 0.1371,
+      "price_tier_min_quantity": 50,
+      "cost_per_board_usd": 0.1371
+    },
+    {
+      "references": [
+        "C2",
+        "C3",
+        "C4",
+        "C5",
+        "C6",
+        "C8",
+        "C9",
+        "C10"
+      ],
+      "mpn": "CC0603KRX7R9BB104",
+      "lcsc": "C14663",
+      "quantity_per_board": 8,
+      "unit_price_usd": 0.0106,
+      "price_tier_min_quantity": 500,
+      "cost_per_board_usd": 0.0848
+    },
+    {
+      "references": [
+        "C7"
+      ],
+      "mpn": "CL10A106KP8NNNC",
+      "lcsc": "C19702",
+      "quantity_per_board": 1,
+      "unit_price_usd": 0.0297,
+      "price_tier_min_quantity": 1,
+      "cost_per_board_usd": 0.0297
+    },
+    {
+      "references": [
+        "Q1"
+      ],
+      "mpn": "SS8550 Y2(RANGE:200-350)",
+      "lcsc": "C8542",
+      "quantity_per_board": 1,
+      "unit_price_usd": 0.0157,
+      "price_tier_min_quantity": 1,
+      "cost_per_board_usd": 0.0157
+    },
+    {
+      "references": [
+        "R6",
+        "R7",
+        "R10"
+      ],
+      "mpn": "0603WAF1002T5E",
+      "lcsc": "C25804",
+      "quantity_per_board": 3,
+      "unit_price_usd": 0.0052,
+      "price_tier_min_quantity": 1,
+      "cost_per_board_usd": 0.0156
+    },
+    {
+      "references": [
+        "C1"
+      ],
+      "mpn": "CL10A105KB8NNNC",
+      "lcsc": "C15849",
+      "quantity_per_board": 1,
+      "unit_price_usd": 0.0152,
+      "price_tier_min_quantity": 1,
+      "cost_per_board_usd": 0.0152
+    },
+    {
+      "references": [
+        "R8",
+        "R9"
+      ],
+      "mpn": "0603WAF1000T5E",
+      "lcsc": "C22775",
+      "quantity_per_board": 2,
+      "unit_price_usd": 0.0026,
+      "price_tier_min_quantity": 1,
+      "cost_per_board_usd": 0.0052
+    },
+    {
+      "references": [
+        "R4"
+      ],
+      "mpn": "0603WAF8201T5E",
+      "lcsc": "C25981",
+      "quantity_per_board": 1,
+      "unit_price_usd": 0.0035,
+      "price_tier_min_quantity": 1,
+      "cost_per_board_usd": 0.0035
+    },
+    {
+      "references": [
+        "R1",
+        "R2"
+      ],
+      "mpn": "0603WAF5101T5E",
+      "lcsc": "C23186",
+      "quantity_per_board": 2,
+      "unit_price_usd": 0.0015,
+      "price_tier_min_quantity": 1,
+      "cost_per_board_usd": 0.003
+    },
+    {
+      "references": [
+        "R5"
+      ],
+      "mpn": "0603WAF4701T5E",
+      "lcsc": "C23162",
+      "quantity_per_board": 1,
+      "unit_price_usd": 0.0028,
+      "price_tier_min_quantity": 1,
+      "cost_per_board_usd": 0.0028
+    },
+    {
+      "references": [
+        "R3"
+      ],
+      "mpn": "0603WAF2002T5E",
+      "lcsc": "C4184",
+      "quantity_per_board": 1,
+      "unit_price_usd": 0.0022,
+      "price_tier_min_quantity": 1,
+      "cost_per_board_usd": 0.0022
+    }
+  ],
+  "component_subtotal_per_board_usd": 1.2986,
+  "estimator_spares_per_100_boards_usd": 1.14,
+  "estimated_parts_total_per_100_boards_usd": 131,
+  "packaged_unit_cogs": null,
+  "twice_cogs_target": null,
   "proposed_retail": 19.99,
   "proposed_price_half": 9.995,
-  "basis": "Offline tsci JLCPCB Standard estimate; 1.0 kg shipment assumption; default US DDP/tax model, not a checkout quote. Accessory, packaging and test lines are planning allowances. Development, prototypes, tooling, selling fees and outbound fulfillment excluded.",
+  "unpriced_additions": [
+    "JST-SH pigtail",
+    "Packaging",
+    "Programming and functional testing"
+  ],
+  "basis": "Offline tsci Standard estimate; 1.0 kg shipment; default US DDP/tax assumptions, not a checkout quote. Component pie uses exact 100-board quantity tiers. Estimated spares are shown separately. Accessories, packaging and programming/test costs are TBD; no assumed labor charge or contingency is included in COGS.",
   "first_100_sales_and_decision": "left blank at user request"
 }

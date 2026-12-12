@@ -25,6 +25,7 @@ Circuit JSON come from TSX and genuine native tsci routes.
 | `python3 scripts/supplier-stock.py` | Live LCSC exact-MPN listings: all 15 in stock; no JLC assembly allocation reserved |
 | Blender rendering of `dist/index/3d.glb` | 27 meshes: board plus 26 supplier package models; actual angled/top 1500 px PNGs visually inspected |
 | `python3 scripts/fill-proposal.py` | 9-page PDF filled and visually inspected; First 100 Sales & Decision page pixel-identical to original, every control blank/Off |
+| Component-cost readback | All 26 populated references in 15 supplier groups; $129.86 quantity-tier BOM + $1.14 estimator spares = $131.00 parts / 100 boards. One blue hue; unquoted accessories, packaging and programming/testing remain TBD. Pie/table exported as searchable vector PDF and PNG. |
 
 ## Fabrication conversion
 
@@ -90,5 +91,9 @@ Prototype fabrication checks pass. No assembled board, actual sensor, USB
 enumeration, firmware upload/recovery, ADC timing/current, noise/calibration,
 ESD or EMC measurements were performed. Bench acceptance requires a manufactured
 prototype and qualified bridge/fixture. No production qualification, USB
-certification or calibrated performance is claimed. No order, reservation,
-release, merge or Slack submission was made.
+certification or calibrated performance is claimed. The user-authorized public
+tsCircuit project is linked to `rushabhcodes/usb-c-load-cell` and contains a
+CLI-uploaded snapshot of the reviewed prototype, with genuine PCB/schematic/3D
+previews. This does not establish automatic synchronization of future Git commits.
+No manufacturing order, part reservation, GitHub release, merge or Slack submission
+was made.

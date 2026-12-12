@@ -31,13 +31,22 @@ mass, not a measured shipment. The baseline automatic estimate assumed 9.564 kg;
 `estimate-100-baseline.json` is retained only to show why that assumption changed.
 The 100-unit landed estimate range is $330.85–$414.48.
 
-Packaged COGS: $3.71 board + $0.45 JST-SH pigtail + $0.30 bag/label/card + $0.75
-programming/test (two minutes at $22.50/hour) + $0.37 board contingency = $5.58.
-Accessories, packaging and test are allowances requiring vendor/bench confirmation.
-Inbound shipping and tax are already included once in the board price. Development,
-prototype/tooling, selling fees and outbound fulfillment are excluded. This is a
-unit-cost estimate, not a First 100 Sales analysis. The form's 2x target is $11.16;
-the brief's retail hypothesis is $19.99, excluding sensor, USB cable and enclosure.
+The component pie lists every populated reference, grouped into 15 exact supplier
+types and 26 fitted parts. Each slice uses the applicable price tier for 100 boards;
+all colors share a blue hue. The exact component subtotal is $1.2986 per board
+($129.86 per 100). The estimator adds $1.14 in spares across the order, giving its
+$131.00 parts line. Spares are not falsely allocated to specific part types.
+JP1 is DNP; TP1–TP7 are bare test pads with no purchased parts.
+
+The landed assembled-board estimate is $3.71 per unit. The included sensor pigtail,
+packaging and programming/functional-testing costs remain unquoted/TBD. There is
+no separately assumed labor charge or contingency in COGS. Therefore packaged COGS
+and its 2x price target remain TBD. Factory SMT assembly fees are already in the
+tsci estimate; programming and a USB/ADC acceptance check are a different activity
+whose cost needs a quote or measured process. Inbound freight and tax are counted
+once. Development, prototype/tooling, selling fees and outbound fulfillment are
+excluded. The retail hypothesis remains $19.99, excluding sensor, USB cable and
+enclosure. No First 100 Sales or Decision field has been completed.
 
 ## Comparison sources
 

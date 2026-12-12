@@ -1,0 +1,18 @@
+{
+  "status": "compiled; no hardware attached or flashed",
+  "arduino_cli": "1.6.0",
+  "core": "CH55xDuino:mcs51@0.0.26",
+  "sdcc": "build.13407_4",
+  "fqbn": "CH55xDuino:mcs51:ch552:clock=24internal,usb_settings=usbcdc,upload_method=usb,bootloader_pin=p36",
+  "flash_bytes": 8083,
+  "flash_limit": 14336,
+  "globals_ram_bytes": 386,
+  "ram_limit": 876,
+  "sha256": {
+    "firmware/controller/adc_math.h": "8f16c2d5023c64c64c642d843aca6f32644277ff5b8c5d46530d982b7b4c9ddf",
+    "firmware/controller/command.h": "385918e94f6b23dc5f778f7aad49254706aa6348e11266a14e16110b71c82b02",
+    "firmware/controller/controller.ino": "93d4a07a61441e7c2aa398ac229abb60d070c68bc6e0104dd9d25c551ddc7ac8",
+    "firmware/controller/hx711_read.h": "7c3cb918665116157e4ae2577d9fe18a394d0f890b9499cc3b5d62b51f27923c",
+    "output/firmware/controller.ino.hex": "b60644bdea5b3f57f64a5f4680b568596f3aa626b93022b6c48bd76120fe487c"
+  }
+}
